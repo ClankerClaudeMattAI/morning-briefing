@@ -1,0 +1,38 @@
+[
+  {
+    "label": "British A",
+    "lang": "en",
+    "id": "voice_zi62cb1awyqm",
+    "description": "A British man in his early seventies, a retired radio newsreader. Deep, slightly gravelly voice, received pronunciation, dry wit, unhurried."
+  },
+  {
+    "label": "British B",
+    "lang": "en",
+    "id": "voice_o50apkitw25a",
+    "description": "A British man in his late sixties, a veteran foreign correspondent. Warm, weathered baritone, educated English accent, conversational."
+  },
+  {
+    "label": "British C",
+    "lang": "en",
+    "id": "voice_escysat955th",
+    "description": "A British man in his seventies, a retired City editor. Soft-spoken, wry and precise, gentle southern English accent."
+  },
+  {
+    "label": "French A",
+    "lang": "fr",
+    "id": "voice_dwi5aqm37xyw",
+    "description": "A French woman in her forties, presenter of the evening television news in Paris. Clear, poised, confident, standard metropolitan French."
+  },
+  {
+    "label": "French B",
+    "lang": "fr",
+    "id": "voice_vfh7qss9buru",
+    "description": "A French woman in her fifties, an experienced radio news anchor. Warm, low-pitched, composed, standard metropolitan French."
+  },
+  {
+    "label": "French C",
+    "lang": "fr",
+    "id": "voice_tsm7hi0dv6uh",
+    "description": "A French woman in her thirties, a business news presenter. Bright, crisp and natural, standard metropolitan French."
+  }
+]
