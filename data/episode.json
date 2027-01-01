@@ -68,7 +68,7 @@
     },
     {
       "voice": "en",
-      "text": "And your question for the weekend. Suppose Friday's jobs report is weak, but oil stays at ninety dollars. Which way should bond yields go, and why is that such an awkward mix for the Fed? That's your briefing. Good morning."
+      "text": "That's your briefing. Good morning."
     }
   ],
   "causes": [
@@ -124,5 +124,138 @@
     "url": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics/id1611374685"
   },
   "hide": [],
-  "question": "Suppose Friday's jobs report is weak but oil stays at $90. Which way should bond yields go, and why is that an awkward mix for the Fed?"
+  "question": "Suppose Friday's jobs report is weak but oil stays at $90. Which way should bond yields go, and why is that an awkward mix for the Fed?",
+  "notes": [
+    {
+      "heading": "Last night's markets",
+      "from": 0,
+      "figures": [
+        "S&P 500",
+        "Nasdaq",
+        "FTSE 100",
+        "CAC 40",
+        "Brent crude",
+        "Copper",
+        "US 10-year"
+      ],
+      "points": [
+        "US shares fell for a fourth day. Europe was calmer.",
+        "The big moves were in oil, copper and bonds.",
+        "Basis point: a hundredth of a percentage point. 14 in a day is a lot for a bond."
+      ],
+      "ft_search": "US stocks oil Treasury yields"
+    },
+    {
+      "heading": "Why oil jumped",
+      "from": 3,
+      "figures": [
+        "Brent crude",
+        "WTI crude"
+      ],
+      "points": [
+        "The New York Times reported that Trump was weighing new strikes on Iran.",
+        "The fear: disruption in the Strait of Hormuz, a narrow route for much of the world's oil.",
+        "Overnight, Trump said nothing was imminent. If traders believe him, some of the rise should fade on Monday."
+      ],
+      "ft_search": "oil Iran Hormuz"
+    },
+    {
+      "heading": "From oil to bonds to shares",
+      "from": 4,
+      "figures": [
+        "US 2-year",
+        "US 10-year",
+        "S&P 500"
+      ],
+      "points": [
+        "Dearer oil → higher inflation → more Fed rate rises → higher bond yields.",
+        "The 2-year and 10-year yields rose equally, so borrowing costs moved up across the board.",
+        "With bonds paying over 5%, shares look less tempting, so they fall."
+      ],
+      "ft_search": "Treasury yields Federal Reserve inflation"
+    },
+    {
+      "heading": "Copper: a tax, not a boom",
+      "from": 6,
+      "figures": [
+        "Copper"
+      ],
+      "points": [
+        "The US announced a surprise 15% tariff on refined copper imports.",
+        "Buyers fear a supply squeeze, so the price shot up.",
+        "Copper often rises when the economy is strong. That isn't the reason this time."
+      ],
+      "ft_search": "copper tariff"
+    },
+    {
+      "heading": "Companies: Weil Gotshal",
+      "from": 7,
+      "points": [
+        "The law firm known for handling bankruptcies is winding itself down.",
+        "Former partners are hiring lawyers over who gets paid."
+      ],
+      "ft_search": "Weil Gotshal"
+    },
+    {
+      "heading": "UK: energy bills",
+      "from": 8,
+      "figures": [
+        "UK 10-year"
+      ],
+      "points": [
+        "The price cap rises 26% today. About 20 million homes in England get £100 off.",
+        "Higher bills feed into inflation, which matters for gilts (UK government bonds)."
+      ],
+      "ft_search": "UK energy price cap inflation"
+    },
+    {
+      "heading": "World",
+      "from": 9,
+      "points": [
+        "Trump has raised tariffs on Canadian cars.",
+        "The Russia-Ukraine new year truce appears to be largely holding. Each side accuses the other of breaches."
+      ],
+      "ft_search": "Canada car tariffs"
+    },
+    {
+      "heading": "France : un budget à l'heure",
+      "from": 10,
+      "figures": [
+        "France 10-year",
+        "Germany 10-year",
+        "CAC 40"
+      ],
+      "points": [
+        "Premier budget prêt au 1er janvier depuis la dissolution de 2024.",
+        "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026. La règle européenne est de 3 %.",
+        "Écart de taux avec l'Allemagne : 1,44 point. C'est la prime de risque de la France."
+      ],
+      "ft_search": "France budget bonds"
+    },
+    {
+      "heading": "France : politique et météo",
+      "from": 12,
+      "points": [
+        "Emmanuel Macron a présenté ses derniers vœux de président.",
+        "Présidentielle : premier tour le 11 avril, second tour le 25 avril.",
+        "Tempête Éric : vigilance rouge ce soir en Gironde et dans les Landes, trains perturbés."
+      ],
+      "ft_search": "French presidential election"
+    },
+    {
+      "heading": "Podcast and the week ahead",
+      "from": 14,
+      "points": [
+        "The Rest Is Politics: an Israeli and a Palestinian peace campaigner on reconciliation.",
+        "Wednesday 6 January: euro area inflation.",
+        "Friday 8 January: US jobs report, the last before the Fed meets on 26 and 27 January."
+      ],
+      "ft_search": "week ahead US jobs report"
+    }
+  ],
+  "answer": [
+    "Yields are pulled both ways. Weak jobs push them down, because investors expect the Fed to support the economy. Oil at $90 pushes them up, because it keeps inflation high.",
+    "The likeliest split: the 2-year yield falls more, as it follows the Fed's next moves, while the 10-year holds up better because it also carries the inflation worry. The gap between them widens, which is called a steeper curve.",
+    "It's awkward because the Fed has two goals, steady prices and healthy employment, and one main tool. Raising rates fights inflation but costs jobs. Cutting helps jobs but risks more inflation. The extreme version is called stagflation."
+  ]
 }

@@ -82,7 +82,7 @@
     "fr": "Bonjour. En France, l'année se termine avec un budget, publié ce matin au Journal officiel. Le chiffre à suivre, c'est l'écart de taux avec l'Allemagne."
   },
   "mic_distance": "medium",
-  "mic_test": true,
+  "mic_test": false,
   "mic_filters": {
     "close": "anull",
     "medium": "highpass=f=95,equalizer=f=170:t=q:w=0.9:g=-4,equalizer=f=3200:t=q:w=1:g=-1.5,deesser=i=0.4,highshelf=f=9000:g=-3,aecho=1:1:13|21|34:0.10|0.07|0.05",

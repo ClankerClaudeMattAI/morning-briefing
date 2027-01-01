@@ -16,7 +16,13 @@
 - **Copyright:** retell in your own words. Headlines may be used as link titles only.
 
 ## Script
-About 700 words, 4 to 5 minutes, written for the ear: short sentences, rounded figures, one idea at a time. Order: numbers; why, linking shares, yields, oil and currencies; companies and deals; UK and world; France (voice `fr`); podcast; today's calendar; one question that tests cause and effect. Friday: spend the last minute on the week's main thread and the answer to one earlier question.
+About 700 words, 4 to 5 minutes, written for the ear: short sentences, rounded figures, one idea at a time. Order: numbers; why, linking shares, yields, oil and currencies; companies and deals; UK and world; France (voice `fr`); podcast; today's calendar. Don't read the question aloud. Friday: spend the last minute on the week's main thread.
+
+## Read-along notes
+`notes` follow the episode's order, 8 to 11 sections, so the listener can read while listening. Each has a short `heading`, `from` (the number, counting from 0, of the segment where it starts), 2 or 3 short `points`, and optionally `figures` (exact names from `numbers.json`) and `ft_search` (2 to 5 plain keywords; the page turns them into an FT search link, so never invent an FT headline). No greetings. Explain one piece of jargon a day, in a point. French sections get French notes. Start the first French section on a French segment.
+
+## Question
+Written only. It should need two linked steps of cause and effect. `answer` is 2 or 3 short paragraphs, hidden until tapped.
 
 ## Format
 ```json
@@ -25,5 +31,6 @@ About 700 words, 4 to 5 minutes, written for the ear: short sentences, rounded f
  "causes": [{"move": "...", "why": "...", "confidence": "one source", "sources": ["..."]}],
  "reads": [{"title": "...", "url": "https://...", "source": "WSJ", "why": "..."}],
  "podcast": {"title": "...", "summary": "...", "url": "https://..."},
- "hide": [], "question": "..."}
+ "notes": [{"heading": "...", "from": 0, "figures": ["S&P 500"], "points": ["..."], "ft_search": "..."}],
+ "hide": [], "question": "...", "answer": ["..."]}
 ```

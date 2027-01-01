@@ -1,5 +1,5 @@
 """Morning briefing. Commands: numbers | audition | build   (standard library + ffmpeg only)"""
-import base64, datetime as dt, email.utils, html, json, os, pathlib, re, subprocess, sys, time
+import base64, datetime as dt, email.utils, hashlib, html, json, os, pathlib, re, subprocess, sys, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
@@ -203,6 +203,19 @@ def cmd_audition():
 # ---------- episode ----------
 CSS = """:root{color-scheme:light dark;--b:light-dark(#f7f5f0,#14171c);--t:light-dark(#1d2026,#eceae4);--m:light-dark(#5d626c,#a4a9b3);--l:light-dark(#d9d5cb,#30353e);--a:light-dark(#8a2432,#f0929d);--u:light-dark(#1f6b45,#7fd0a3);--d:light-dark(#a3302f,#f29a94)}
 *{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:17px/1.55 Georgia,serif}main{max-width:680px;margin:auto;padding:28px 18px 60px}h1{font-size:30px;line-height:1.15;margin:0 0 4px}h2{font-size:20px;margin:34px 0 8px}p{margin:6px 0}audio{width:100%;margin:16px 0 0}a{color:var(--a);text-underline-offset:3px}small,.m{color:var(--m);font:14px/1.45 system-ui,sans-serif}table{width:100%;border-collapse:collapse;font:15px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}td{padding:7px 0;border-bottom:1px solid var(--l)}td+td{text-align:right;padding-left:12px}th{text-align:left;padding:16px 0 4px;color:var(--m);font-weight:600}.u{color:var(--u)}.d{color:var(--d)}article{padding:12px 0;border-bottom:1px solid var(--l)}article a{font-weight:700}"""
+CSS += """
+.player{position:sticky;top:0;z-index:2;background:var(--b);padding:10px 0;border-bottom:1px solid var(--l)}.player audio{margin:0;display:block}.btns{display:flex;gap:8px;margin-top:8px}.btns button{flex:1;min-height:44px;font:600 15px system-ui,sans-serif;color:var(--t);background:transparent;border:1px solid var(--l);border-radius:8px}
+.note{padding:18px 0 18px 14px;border-left:3px solid transparent;border-bottom:1px solid var(--l);scroll-margin-top:130px}.note.on{border-left-color:var(--a)}.note h2{margin:0}.jump{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:12px;width:100%;min-height:44px;align-items:center;font:700 21px/1.25 Georgia,serif}.jump:focus-visible{outline:2px solid var(--a)}.jump span{font:14px system-ui,sans-serif;color:var(--m)}
+.note ul{margin:6px 0;padding-left:20px}.note li{margin:7px 0}.note ul.chips{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px 16px;margin:8px 0 12px;font:16px/1.35 system-ui,sans-serif;font-variant-numeric:tabular-nums}.note ul.chips li{margin:0}.chips b{display:block;font-size:13px;color:var(--m);font-weight:600}.chips span{white-space:nowrap}
+.ft{display:inline-block;padding:9px 0;font:600 15px system-ui,sans-serif}.big{font-size:24px;margin-top:42px}h3{font:600 15px system-ui,sans-serif;color:var(--m);margin:18px 0 2px}td:first-child{width:44%}td span{white-space:nowrap}details{margin-top:12px}summary{cursor:pointer;min-height:44px;font:600 16px/44px system-ui,sans-serif;color:var(--a)}"""
+JS = """(function(){var a=document.getElementById('a'),n=[].slice.call(document.querySelectorAll('.note')),cur=-1,touched=0,r=[1,0.85,1.15],i=0;
+function T(k){return+n[k].dataset.t}
+['touchmove','wheel'].forEach(function(e){addEventListener(e,function(){touched=Date.now()},{passive:true})});
+a.ontimeupdate=function(){var k=-1;for(var j=0;j<n.length;j++)if(a.currentTime>=T(j)-.3)k=j;if(k===cur)return;if(cur>=0)n[cur].classList.remove('on');cur=k;if(k<0)return;n[k].classList.add('on');
+if(!a.paused&&Date.now()-touched>8000)n[k].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
+n.forEach(function(e,k){e.querySelector('.jump').onclick=function(){a.currentTime=T(k);a.play()}});
+document.getElementById('back').onclick=function(){a.currentTime=Math.max(0,a.currentTime-15)};
+document.getElementById('speed').onclick=function(){i=(i+1)%3;a.playbackRate=r[i];this.textContent='Speed '+r[i]+'x'}})();"""
 def page(title, body):
     return (f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="robots" content="noindex"><title>{html.escape(title)}</title><style>{CSS}</style><main>{body}</main></html>')
@@ -218,23 +231,36 @@ def check(ep):
     if any(c.get("confidence") not in ("widely reported", "one source", "unclear") for c in ep.get("causes", [])): e.append("bad confidence label")
     links = ep.get("reads", []) + ([ep["podcast"]] if ep.get("podcast") else [])
     if any(not str(l.get("url", "")).startswith("https://") for l in links): e.append("links must start https://")
+    at = [n.get("from") for n in ep.get("notes", [])]
+    if not at or any(not isinstance(a, int) or not 0 <= a < len(seg) for a in at) or at != sorted(set(at)) or any(not n.get("heading") or not n.get("points") for n in ep["notes"]): e.append("notes need a heading, points and a rising 'from' segment number")
     if e: raise SystemExit("episode.json problems: " + "; ".join(e))
 
 def chunks(segs, limit=1800):
+    """Join neighbouring segments into few voice requests: [voice, text, [segment numbers]]"""
     out = []
-    for s in segs:
+    for n, s in enumerate(segs):
         t = s["text"].strip()
-        if out and out[-1][0] == s["voice"] and len(out[-1][1]) + len(t) < limit: out[-1][1] += "\n\n" + t
-        else: out.append([s["voice"], t])
+        if out and out[-1][0] == s["voice"] and len(out[-1][1]) + len(t) < limit: out[-1][1] += "\n\n" + t; out[-1][2].append(n)
+        else: out.append([s["voice"], t, [n]])
     return out
+
+def voiced(lang, text):
+    """Reuse audio already made for identical words, so a page change costs no voice requests."""
+    voice, style = CFG["voices"][lang], CFG["style"][lang]
+    f = ROOT / "cache" / (hashlib.sha256(f"{voice}|{style}|{text}".encode()).hexdigest()[:24] + ".wav")
+    if not f.exists(): f.parent.mkdir(exist_ok=True); f.write_bytes(speak(text, voice, style))
+    return f.read_bytes()
+
+def seconds(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
 
 def cmd_build():
     ep = load("data/episode.json") or {}; check(ep)
     if not all(CFG["voices"].values()): raise SystemExit("Choose the voices first (config.json > voices)")
-    site = ROOT / "site"; site.mkdir(exist_ok=True); parts, tested = [], []
-    for i, (lang, text) in enumerate(chunks(ep["segments"])):
+    site = ROOT / "site"; site.mkdir(exist_ok=True); parts, tested, starts, clock = [], [], {}, 0.0
+    for i, (lang, text, members) in enumerate(chunks(ep["segments"])):
         raw, wav = site / f"{i}.raw.wav", site / f"{i}.wav"
-        raw.write_bytes(speak(text, CFG["voices"][lang], CFG["style"][lang]))
+        raw.write_bytes(voiced(lang, text))
         level = ",loudnorm=I=-16:TP=-1.5"
         ffmpeg("-i", raw, "-af", CFG["mic_filters"][CFG["mic_distance"]] + level + ",apad=pad_dur=0.6", "-ar", 44100, "-ac", 1, wav)
         if CFG.get("mic_test") and lang not in tested:
@@ -242,33 +268,51 @@ def cmd_build():
             for d, f in CFG["mic_filters"].items():
                 ffmpeg("-i", raw, "-t", 14, "-af", f + level, "-ar", 44100, "-ac", 1, "-b:a", "128k", site / f"mic-{lang}-{d}.mp3")
         raw.unlink(); parts.append(wav)
+        # Where each segment starts, estimated from its share of the words in this stretch of audio.
+        length, sizes = seconds(wav), [len(ep["segments"][m]["text"]) for m in members]
+        for k, m in enumerate(members): starts[m] = clock + (length - 0.6) * sum(sizes[:k]) / sum(sizes)
+        clock += length
     lst = site / "list.txt"; lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
     ffmpeg("-f", "concat", "-i", lst, "-b:a", "128k", site / "latest.mp3")
     for p in parts + [lst]: p.unlink()
     x, n = html.escape, load("data/numbers.json", {"quotes": []})
     n["quotes"] = [q for q in n["quotes"] if q["name"] not in ep.get("hide", [])]
-    day = dt.date.fromisoformat(ep["date"]); b = [f'<h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p><audio controls src="latest.mp3?{ep["date"]}-{now():%H%M}"></audio>']
-    reads = list(ep.get("reads", [])); pod = ep.get("podcast")
-    if reads or pod:
-        b.append("<h2>Reading list</h2>")
-        for r in reads: b.append(f'<article><a href="{x(r["url"], True)}">{x(r["title"])}</a><p>{x(r.get("why",""))}</p><small>{x(r.get("source",""))}</small></article>')
-        if pod: b.append(f'<article><a href="{x(pod["url"], True)}">{x(pod["title"])}</a><p>{x(pod.get("summary",""))}</p><small>The Rest Is Politics, new episode</small></article>')
-    if ep.get("causes"):
-        b.append("<h2>What moved, and why</h2>" + "".join(f'<article><b>{x(c["move"])}</b><p>{x(c["why"])}</p><small>{x(c["confidence"].capitalize())}{": " + x(", ".join(c.get("sources", []))) if c.get("sources") else ""}</small></article>' for c in ep["causes"]))
+    day = dt.date.fromisoformat(ep["date"]); by = {q["name"]: q for q in n["quotes"]}
+    def figure(r):
+        g, last = r["group"], r["last"]
+        return f"{last:.2f}%" if g == "Yields" else f"{last:,.4f}" if g == "Currencies" and last < 10 else f"{last:,.2f}" if last < 1000 else f"{last:,.0f}"
+    def change(r):
+        bp = "change_bp" in r; c = r["change_bp"] if bp else r["change_pct"]
+        if c is None: return '<span class="m">no change data</span>'
+        arrow, cls = ("\u25b2", "u") if c > 0 else ("\u25bc", "d") if c < 0 else ("", "")
+        return f'<span class="{cls}">{arrow} {abs(c):.{1 if bp else 2}f}{" bp" if bp else "%"}</span>'
+    def ft(q): return f'<a class="ft" href="https://www.ft.com/search?{urllib.parse.urlencode({"q": q, "sort": "date"})}">Find this in the FT</a>' if q else ""
+    b = [f'<header><h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p></header>'
+         f'<div class="player"><audio id="a" controls preload="metadata" src="latest.mp3?{ep["date"]}-{now():%H%M}"></audio>'
+         '<div class="btns"><button id="back">Back 15 seconds</button><button id="speed">Speed 1x</button></div></div><section class="read">']
+    for note in ep["notes"]:
+        first = note["from"]; fr = ep["segments"][first]["voice"] == "fr"; t = starts[first]
+        chips = "".join(f'<li><b>{x(q)}</b> {figure(by[q])} {change(by[q])}</li>' for q in note.get("figures", []) if q in by)
+        b.append(f'<article class="note" data-t="{t:.1f}"{" lang=fr" if fr else ""}><h2><button class="jump" title="Play from here">{x(note["heading"])}<span>{int(t // 60)}:{int(t % 60):02d}</span></button></h2>'
+                 + (f'<ul class="chips">{chips}</ul>' if chips else "") + "<ul>" + "".join(f"<li>{x(p)}</li>" for p in note["points"]) + f'</ul>{ft(note.get("ft_search"))}</article>')
+    b.append("</section>")
+    reads, pod = list(ep.get("reads", [])), ep.get("podcast")
+    b.append('<section><h2 class="big">Reading list</h2>')
+    for r in reads: b.append(f'<article><a href="{x(r["url"], True)}">{x(r["title"])}</a><p>{x(r.get("why",""))}</p><small>{x(r.get("source",""))}</small></article>')
+    if pod: b.append(f'<article><a href="{x(pod["url"], True)}">{x(pod["title"])}</a><p>{x(pod.get("summary",""))}</p><small>The Rest Is Politics</small></article>')
+    b.append('<article><a href="https://www.ft.com/the-big-read">The FT Big Read</a><p>Opens the latest ones.</p><small>FT</small></article></section>')
     if n["quotes"]:
-        b.append("<h2>The numbers</h2><table>"); g = None
-        for r in n["quotes"]:
-            if r["group"] != g: g = r["group"]; b.append(f'<tr><th colspan="3">{g}</th></tr>')
-            c = r.get("change_bp", r.get("change_pct")); u = " bp" if "change_bp" in r else "%"
-            shown = "n/a" if c is None else f'{c:+.{1 if u == " bp" else 2}f}{u}'; c = c or 0
-            fig = f'{r["last"]:.2f}%' if g == "Yields" else f'{r["last"]:,.4f}' if g == "Currencies" and r["last"] < 10 else f'{r["last"]:,.2f}'
-            b.append(f'<tr><td>{x(r["name"])}</td><td>{fig}</td><td class="{"u" if c > 0 else "d" if c < 0 else ""}">{shown}</td></tr>')
+        b.append('<section><h2 class="big">The numbers</h2><div class="nums">')
+        for g in dict.fromkeys(q["group"] for q in n["quotes"]):
+            b.append(f"<div><h3>{g}</h3><table>" + "".join(f'<tr><td>{x(q["name"])}</td><td>{figure(q)}</td><td>{change(q)}</td></tr>' for q in n["quotes"] if q["group"] == g) + "</table></div>")
         t = dt.datetime.fromisoformat(n["snapshot_utc"])
-        b.append(f'</table><p class="m">{x(n["source"])}, all taken at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close.</p>')
-    if ep.get("question"): b.append(f'<h2>Today\'s question</h2><p>{x(ep["question"])}</p>')
-    if tested:
-        b.append("<h2>Microphone test</h2>" + "".join(f'<article><b>{"British" if l == "en" else "French"}, {d}</b><audio controls src="mic-{l}-{d}.mp3"></audio></article>' for l in tested for d in CFG["mic_filters"]))
-    (site / "index.html").write_text(page("Morning briefing", "".join(b)))
+        b.append(f'</div><p class="m">All from CNBC, taken together at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close.</p></section>')
+    if ep.get("causes"):
+        b.append('<section><h2 class="big">What moved, and why</h2>' + "".join(f'<article><b>{x(c["move"])}</b><p>{x(c["why"])}</p><small>{x(c["confidence"].capitalize())}{": " + x(", ".join(c.get("sources", []))) if c.get("sources") else ""}</small></article>' for c in ep["causes"]) + "</section>")
+    if ep.get("question"):
+        ans = "".join(f"<p>{x(p)}</p>" for p in ep.get("answer", []))
+        b.append(f'<section><h2 class="big">Today\'s question</h2><p>{x(ep["question"])}</p>' + (f"<details><summary>Show the answer</summary>{ans}</details>" if ans else "") + "</section>")
+    (site / "index.html").write_text(page("Morning briefing", "".join(b) + f"<script>{JS}</script>"))
     (site / "links.txt").write_text("\n".join([r["url"] for r in reads] + ([pod["url"]] if pod else [])))
     (site / "date.txt").write_text(ep["date"])
 

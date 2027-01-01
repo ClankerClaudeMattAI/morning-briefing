@@ -11,6 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache@v4
+        with: {path: cache, key: "voice-${{ github.run_id }}", restore-keys: voice-}
       - run: python3 scripts/newsroom.py build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
