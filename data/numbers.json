@@ -1,8 +1,35 @@
 {
-  "snapshot_utc": "2027-01-01T11:42:58+00:00",
+  "snapshot_utc": "2027-01-01T11:45:26+00:00",
   "source": "CNBC quotes",
-  "france_germany_spread_bp": null,
+  "france_germany_spread_bp": 144.0,
   "quotes": [
+    {
+      "group": "Shares",
+      "name": "S&P 500",
+      "last": 7265.61,
+      "previous_close": 7331.44,
+      "as_of": "2026-12-31",
+      "instrument": "S&P 500 Index",
+      "change_pct": -0.9
+    },
+    {
+      "group": "Shares",
+      "name": "Nasdaq",
+      "last": 24493.168,
+      "previous_close": 24729.819,
+      "as_of": "2026-12-31",
+      "instrument": "NASDAQ Composite",
+      "change_pct": -0.96
+    },
+    {
+      "group": "Shares",
+      "name": "Dow",
+      "last": 49520.78,
+      "previous_close": 49962.51,
+      "as_of": "2026-12-31",
+      "instrument": "Dow Jones Industrial Average",
+      "change_pct": -0.88
+    },
     {
       "group": "Shares",
       "name": "FTSE 100",
@@ -46,7 +73,8 @@
       "previous_close": 4.839,
       "as_of": "2026-12-31T14:30:00.000-0500",
       "instrument": "U.S. 2 Year Treasury",
-      "change_bp": 14.4
+      "change_bp": 14.4,
+      "confirm_before_use": true
     },
     {
       "group": "Yields",
@@ -55,16 +83,26 @@
       "previous_close": 5.056,
       "as_of": "2026-12-31T14:30:00.000-0500",
       "instrument": "U.S. 10 Year Treasury",
-      "change_bp": 14.4
+      "change_bp": 14.4,
+      "confirm_before_use": true
     },
     {
       "group": "Yields",
       "name": "UK 10-year",
       "last": 5.1391,
-      "previous_close": 5.1391,
+      "previous_close": null,
       "as_of": "2026-12-31T12:30:58.000+0000",
       "instrument": "British 10 Year Gilt",
-      "change_bp": 0.0
+      "change_bp": null
+    },
+    {
+      "group": "Yields",
+      "name": "Germany 10-year",
+      "last": 3.2873,
+      "previous_close": 3.294,
+      "as_of": "2026-12-31T08:06:32.000+0100",
+      "instrument": "German 10 Year Bond",
+      "change_bp": -0.7
     },
     {
       "group": "Yields",
@@ -80,9 +118,10 @@
       "name": "Brent crude",
       "last": 90.15,
       "previous_close": 84.32,
-      "as_of": "2027-01-02T00:55:04.000+0100",
+      "as_of": "2026-12-31",
       "instrument": "ICE Brent Crude (Mar'27)",
       "change_pct": 6.91,
+      "confirm_before_use": true,
       "contract_changed": false
     },
     {
@@ -93,6 +132,7 @@
       "as_of": "2026-12-31",
       "instrument": "WTI Crude (Feb'27)",
       "change_pct": 5.61,
+      "confirm_before_use": true,
       "contract_changed": false
     },
     {
@@ -113,6 +153,7 @@
       "as_of": "2026-12-31",
       "instrument": "Copper (Mar'27)",
       "change_pct": 9.97,
+      "confirm_before_use": true,
       "contract_changed": false
     },
     {
@@ -128,26 +169,33 @@
       "group": "Currencies",
       "name": "Euro/dollar",
       "last": 1.054,
-      "previous_close": 1.054,
+      "previous_close": null,
       "as_of": "2026-12-31T19:03:00.000-0500",
       "instrument": "EUR/USD",
-      "change_pct": 0.0
+      "change_pct": null
+    },
+    {
+      "group": "Currencies",
+      "name": "Dollar/yen",
+      "last": 162.97,
+      "previous_close": 162.44,
+      "as_of": "2026-12-31T16:59:00.000-0500",
+      "instrument": "USD/JPY",
+      "change_pct": 0.33
     },
     {
       "group": "Currencies",
       "name": "Dollar index",
       "last": 107.44,
-      "previous_close": 107.44,
+      "previous_close": null,
       "as_of": "2026-12-31",
       "instrument": "ICE U.S. Dollar Index",
-      "change_pct": 0.0
+      "change_pct": null
     }
   ],
   "problems": [
-    "S&P 500: price, change and previous close disagree, so it was left out",
-    "Nasdaq: price, change and previous close disagree, so it was left out",
-    "Dow: price, change and previous close disagree, so it was left out",
-    "Germany 10-year: price, change and previous close disagree, so it was left out",
-    "Dollar/yen: price, change and previous close disagree, so it was left out"
+    "UK 10-year: level is fine, but its change isn't available",
+    "Euro/dollar: level is fine, but its change isn't available",
+    "Dollar index: level is fine, but its change isn't available"
   ]
 }

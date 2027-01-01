@@ -1,6 +1,6 @@
 {
-  "fetched_utc": "2027-01-01T11:42:57+00:00",
-  "since": "2026-12-30T23:42:55+00:00",
+  "fetched_utc": "2027-01-01T11:45:26+00:00",
+  "since": "2026-12-30T23:45:24+00:00",
   "feeds": {
     "wsj_deals": [
       {
@@ -416,16 +416,22 @@
     ],
     "france": [
       {
+        "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+        "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+        "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:43:15+00:00"
+      },
+      {
         "title": "En Grande-Bretagne, des rassemblements masculinistes, inspirés des \"battles d'aura\" inquiètent les autorités",
         "summary": "Des centaines d’adolescents se retrouvent dans des centres-villes britanniques pour des duels d’apparence, les \"mog battles\". La police a arrêté deux jeunes, soupçonnés de faire partie de la mouvance masculiniste.",
         "url": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-[lestitres]",
         "published": "2027-01-01T11:37:16+00:00"
       },
       {
-        "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
-        "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
-        "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T11:21:19+00:00"
+        "title": "\"La ville nous appartient\", \"The Pitt\", \"Neuromancien\"… Quelles séries vous attendent en janvier 2027 ?",
+        "summary": "De Hugh Laurie à Jamie Dornan, en passant par Cécile de France et Simon Abkarian : un casting cinq étoiles, des enquêtes, Mussolini qui prend le pouvoir et de la grande science-fiction dans notre sélection pour affronter la nouvelle année. Voici dix nouveautés à découvrir.",
+        "url": "https://www.franceinfo.fr/culture/series/la-ville-nous-appartient-the-pitt-neuromancien-quelles-series-vous-attendent-en-janvier-2027_8348663.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:36:52+00:00"
       },
       {
         "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
@@ -462,12 +468,6 @@
         "summary": "Un an après l'incendie, qui a fait 41 morts et 115 blessés en Suisse au Nouvel-An 2026, une cérémonie d'hommage est organisée le 1er janvier.",
         "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/une-commemoration-peut-faire-sens-pour-certaines-victimes-et-pas-du-tout-pour-d-autres-selon-une-psychiatre-qui-accompagne-des-survivants-de-l-incendie-de-crans-montana_8352341.html#xtor=RSS-3-[lestitres]",
         "published": "2027-01-01T10:29:51+00:00"
-      },
-      {
-        "title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-        "summary": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations [ont été] commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
-        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T10:23:13+00:00"
       },
       {
         "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
