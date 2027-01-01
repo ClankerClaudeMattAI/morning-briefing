@@ -56,14 +56,26 @@ def quotes():
         last, chg, prev = num(r.get("last")), num(r.get("change")), num(r.get("previous_day_closing"))
         if last is None or chg is None:
             problems.append(f"{name}: no usable price"); continue
-        # The percentage is worked out from one pair of prices, never copied from elsewhere.
-        base = prev if prev else last - chg
+        # After the close CNBC sets "previous close" to today's price, so then work back from the change.
+        rolled = prev is not None and prev == last
+        base = last - chg if rolled or not prev else prev
         if abs((last - base) - chg) > max(abs(last) * 0.0005, 0.006):
             problems.append(f"{name}: price, change and previous close disagree, so it was left out"); continue
+        said = num(r.get("change_pct"))
+        if group != "Yields" and said is not None and abs((last / base - 1) * 100 - said) > 0.06:
+            problems.append(f"{name}: its percentage doesn't match its price, so it was left out"); continue
+        when = r.get("last_time") or ""
+        if when[:10] > (now() + dt.timedelta(hours=14)).date().isoformat() or (group == "Commodities" and r.get("settleDate") and when[:10] > r["settleDate"] and when[:10] > now().date().isoformat()):
+            when = r.get("settleDate")
         row = {"group": group, "name": name, "last": last, "previous_close": round(base, 4),
-               "as_of": r.get("last_time"), "instrument": r.get("name")}
-        if group == "Yields": row["change_bp"] = round((last - base) * 100, 1)
-        else: row["change_pct"] = round((last / base - 1) * 100, 2)
+               "as_of": when, "instrument": r.get("name")}
+        unknown = rolled and chg == 0  # the feed has reset, so the real move isn't known
+        if unknown:
+            row["previous_close"] = None; problems.append(f"{name}: level is fine, but its change isn't available")
+        key, move = ("change_bp", round((last - base) * 100, 1)) if group == "Yields" else ("change_pct", round((last / base - 1) * 100, 2))
+        row[key] = None if unknown else move
+        if not unknown and abs(move) >= {"Shares": 2.5, "Yields": 10, "Commodities": 4, "Currencies": 1.5}[group]:
+            row["confirm_before_use"] = True
         if group == "Commodities":
             old = before.get(name, {}).get("instrument")
             row["contract_changed"] = bool(old and old != row["instrument"])
@@ -211,6 +223,7 @@ def cmd_build():
     ffmpeg("-f", "concat", "-i", lst, "-b:a", "128k", site / "latest.mp3")
     for p in parts + [lst]: p.unlink()
     x, n = html.escape, load("data/numbers.json", {"quotes": []})
+    n["quotes"] = [q for q in n["quotes"] if q["name"] not in ep.get("hide", [])]
     day = dt.date.fromisoformat(ep["date"]); b = [f'<h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p><audio controls src="latest.mp3"></audio>']
     reads = list(ep.get("reads", [])); pod = ep.get("podcast")
     if reads or pod:
@@ -224,8 +237,9 @@ def cmd_build():
         for r in n["quotes"]:
             if r["group"] != g: g = r["group"]; b.append(f'<tr><th colspan="3">{g}</th></tr>')
             c = r.get("change_bp", r.get("change_pct")); u = " bp" if "change_bp" in r else "%"
+            shown = "n/a" if c is None else f'{c:+.{1 if u == " bp" else 2}f}{u}'; c = c or 0
             fig = f'{r["last"]:.2f}%' if g == "Yields" else f'{r["last"]:,.4f}' if g == "Currencies" and r["last"] < 10 else f'{r["last"]:,.2f}'
-            b.append(f'<tr><td>{x(r["name"])}</td><td>{fig}</td><td class="{"u" if c > 0 else "d" if c < 0 else ""}">{c:+.{1 if u == " bp" else 2}f}{u}</td></tr>')
+            b.append(f'<tr><td>{x(r["name"])}</td><td>{fig}</td><td class="{"u" if c > 0 else "d" if c < 0 else ""}">{shown}</td></tr>')
         t = dt.datetime.fromisoformat(n["snapshot_utc"])
         b.append(f'</table><p class="m">{x(n["source"])}, all taken at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close.</p>')
     if ep.get("question"): b.append(f'<h2>Today\'s question</h2><p>{x(ep["question"])}</p>')
