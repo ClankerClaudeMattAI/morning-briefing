@@ -1,6 +1,6 @@
 name: 2. Voice and publish the episode
 on:
-  push: {branches: [main], paths: [data/episode.json]}
+  push: {branches: [main], paths: [data/episode.json, scripts/newsroom.py, config.json, links.json]}
   workflow_dispatch:
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: site
