@@ -1,6 +1,6 @@
 {
-  "fetched_utc": "2027-01-01T11:45:26+00:00",
-  "since": "2026-12-30T23:45:24+00:00",
+  "fetched_utc": "2027-01-01T12:07:47+00:00",
+  "since": "2026-12-31T00:07:45+00:00",
   "feeds": {
     "wsj_deals": [
       {
@@ -240,15 +240,21 @@
         "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
         "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-31T01:52:39+00:00"
-      },
-      {
-        "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-        "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T00:07:05+00:00"
       }
     ],
     "world": [
+      {
+        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+        "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T11:53:42+00:00"
+      },
+      {
+        "title": "In pictures: World rings in new year with spectacular celebrations",
+        "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+        "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T11:47:07+00:00"
+      },
       {
         "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
         "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -260,12 +266,6 @@
         "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
         "published": "2027-01-01T10:41:37+00:00"
-      },
-      {
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-        "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T10:06:43+00:00"
       },
       {
         "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -392,12 +392,6 @@
         "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
         "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-31T01:52:39+00:00"
-      },
-      {
-        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-        "summary": "The latest attacks have drawn condemnation from countries around the world.",
-        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T01:16:09+00:00"
       }
     ],
     "uk_politics": [
@@ -415,6 +409,12 @@
       }
     ],
     "france": [
+      {
+        "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+        "summary": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 66 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:54:07+00:00"
+      },
       {
         "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
         "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
@@ -434,12 +434,6 @@
         "published": "2027-01-01T11:36:52+00:00"
       },
       {
-        "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
-        "summary": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 66 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
-        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T11:20:45+00:00"
-      },
-      {
         "title": "Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
         "summary": "Extensions d'aéroports, explosion du trafic, cabines de luxe… Alors que l'aviation s'est engagée à se décarboner, la cellule investigation de Radio France a enquêté sur les choix industriels et commerciaux qui compliquent cet objectif. Une trajectoire qui inquiète jusque dans les rangs du secteur.",
         "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-[lestitres]",
@@ -452,8 +446,8 @@
         "published": "2027-01-01T10:48:08+00:00"
       },
       {
-        "title": "La circulation des trains perturbée dans quasiment toutes les régions, en raison de la tempête Eric",
-        "summary": "Seules l'Occitanie et la région Provence-Alpes-Côte d'Azur sont pour l'instant épargnées.",
+        "title": "La circulation des trains perturbée dans quasiment toutes les régions et des foyers privés d'électricité, en raison de la tempête Eric",
+        "summary": "Seules l'Occitanie et la région Provence-Alpes-Côte d'Azur sont pour l'instant épargnées par les restrictions de circulation sur le réseau ferroviaire. Des coupures d'électricité sont également signalées dans les régions de la moitié nord du pays.",
         "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-[lestitres]",
         "published": "2027-01-01T10:39:36+00:00"
       },

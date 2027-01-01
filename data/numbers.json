@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2027-01-01T11:45:26+00:00",
+  "snapshot_utc": "2027-01-01T12:07:47+00:00",
   "source": "CNBC quotes",
   "france_germany_spread_bp": 144.0,
   "quotes": [
@@ -161,7 +161,7 @@
       "name": "Pound/dollar",
       "last": 1.2675,
       "previous_close": 1.267,
-      "as_of": "2027-01-01T06:24:00.000-0500",
+      "as_of": "2027-01-01T07:00:00.000-0500",
       "instrument": "GBP/USD",
       "change_pct": 0.04
     },
