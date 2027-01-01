@@ -1,0 +1,21 @@
+name: 1. Get the numbers and headlines
+on:
+  push: {branches: [main], paths: [data/request.txt]}
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: numbers
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/newsroom.py numbers
+      - name: Save them
+        if: always()
+        run: |
+          git config user.name briefing-bot
+          git config user.email briefing-bot@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || git commit -m "Numbers and headlines"
+          git pull --rebase origin main
+          git push

@@ -1,0 +1,24 @@
+name: 0. Voice auditions
+on:
+  workflow_dispatch:
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: site
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 scripts/newsroom.py audition
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Remember the voices
+        run: |
+          git config user.name briefing-bot
+          git config user.email briefing-bot@users.noreply.github.com
+          git add data/voices.json
+          git diff --cached --quiet || (git commit -m "Audition voices" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - uses: actions/deploy-pages@v4

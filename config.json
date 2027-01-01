@@ -1,0 +1,41 @@
+{
+  "quotes_url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol",
+  "symbols": {
+    "Shares": {"S&P 500": ".SPX", "Nasdaq": ".IXIC", "Dow": ".DJI", "FTSE 100": ".FTSE", "CAC 40": ".FCHI", "DAX": ".GDAXI", "Nikkei 225": ".N225"},
+    "Yields": {"US 2-year": "US2Y", "US 10-year": "US10Y", "UK 10-year": "UK10Y-GB", "Germany 10-year": "DE10Y-DE", "France 10-year": "FR10Y-FR"},
+    "Commodities": {"Brent crude": "@LCO.1", "WTI crude": "@CL.1", "Gold": "@GC.1", "Copper": "@HG.1"},
+    "Currencies": {"Pound/dollar": "GBP=", "Euro/dollar": "EUR=", "Dollar/yen": "JPY=", "Dollar index": ".DXY"}
+  },
+  "feeds": {
+    "wsj_deals": ["https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness", "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"],
+    "wsj_markets": ["https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"],
+    "business": ["https://feeds.bbci.co.uk/news/business/rss.xml"],
+    "world": ["https://feeds.bbci.co.uk/news/world/rss.xml"],
+    "uk_politics": ["https://feeds.bbci.co.uk/news/politics/rss.xml"],
+    "france": ["https://www.franceinfo.fr/titres.rss", "https://www.franceinfo.fr/economie.rss"],
+    "rest_is_politics": ["https://feeds.megaphone.fm/GLT9190936013"]
+  },
+  "rest_is_politics_page": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics/id1611374685",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voices": {"en": "", "fr": ""},
+  "style": {
+    "en": "calm, dry and unhurried, like the early radio news, with natural pauses",
+    "fr": "clear, warm and assured, at the pace of a television news bulletin"
+  },
+  "audition": {
+    "en": [
+      "A British man in his early seventies, a retired radio newsreader. Deep, slightly gravelly voice, received pronunciation, dry wit, unhurried.",
+      "A British man in his late sixties, a veteran foreign correspondent. Warm, weathered baritone, educated English accent, conversational.",
+      "A British man in his seventies, a retired City editor. Soft-spoken, wry and precise, gentle southern English accent."
+    ],
+    "fr": [
+      "A French woman in her forties, presenter of the evening television news in Paris. Clear, poised, confident, standard metropolitan French.",
+      "A French woman in her fifties, an experienced radio news anchor. Warm, low-pitched, composed, standard metropolitan French.",
+      "A French woman in her thirties, a business news presenter. Bright, crisp and natural, standard metropolitan French."
+    ]
+  },
+  "audition_text": {
+    "en": "Good morning. Oil has turned around overnight, and it has taken bond yields with it. Here's the thread to hold on to: dearer oil means more inflation, and more inflation keeps interest rates higher for longer.",
+    "fr": "Bonjour. En France, l'année se termine avec un budget, publié ce matin au Journal officiel. Le chiffre à suivre, c'est l'écart de taux avec l'Allemagne."
+  }
+}
