@@ -21,6 +21,7 @@
 - **FT:** not used here. The listener's phone gets those headlines itself.
 - **The Rest Is Politics:** if `rest_is_politics` has a new episode, add `podcast` and one or two spoken sentences on what it covers. Otherwise use null and don't mention it.
 - **France:** written in French from scratch, not translated. Politics and the economy, 60 to 90 seconds.
+- **Private:** never use anything from Matt's email, calendar or files. The page is public.
 - **Copyright:** retell in your own words. Headlines may be used as link titles only.
 
 ## Script
