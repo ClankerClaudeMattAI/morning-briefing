@@ -202,16 +202,20 @@ def cmd_audition():
 
 # ---------- episode ----------
 CSS = """
-:root{color-scheme:dark;--bg:#0b0a08;--panel:#14120f;--line:#322d25;--t:#ece7dd;--m:#a69d8d;--o:#f7a52b;--u:#4cd08a;--d:#ff7a70;--f:Barlow,system-ui,sans-serif;--c:"Barlow Condensed",Barlow,system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#040403;--panel:#11100d;--line:#2b2720;--t:#ece7dd;--m:#a69d8d;--o:#f7a52b;--h:var(--o);--u:#4cd08a;--d:#ff7a70;--bar:#000;--f:Barlow,system-ui,sans-serif;--c:"Barlow Condensed",Barlow,system-ui,sans-serif}
+[data-theme=midnight]{--bg:#14171c;--panel:#1c2027;--line:#30353e;--t:#eceae4;--m:#a4a9b3;--o:#f0929d;--h:#eceae4;--u:#7fd0a3;--d:#f29a94;--bar:#0f1216}
+[data-theme=light]{color-scheme:light;--bg:#fcfbf8;--panel:#f1f0ea;--line:#dad8d0;--t:#1b1c1e;--m:#5f6368;--o:#0b57d0;--h:#1b1c1e;--u:#14713d;--d:#b3261e;--bar:#fff}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--t);font:18px/1.5 var(--f)}p{margin:6px 0}a{color:var(--o);text-underline-offset:3px}small,.m{color:var(--m);font-size:15px}.u{color:var(--u)}.d{color:var(--d)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--o);outline-offset:2px}
-.tape{position:sticky;top:0;z-index:3;height:42px;background:#000;border-bottom:1px solid var(--o);overflow:hidden;display:flex}.tape ul{flex:none;display:flex;align-items:center;margin:0;padding:0;list-style:none;animation:tape 60s linear infinite;font:500 17px/1 var(--c);font-variant-numeric:tabular-nums}.tape:hover ul,.tape:active ul{animation-play-state:paused}.tape li{white-space:nowrap;padding:0 16px;border-right:1px solid var(--line)}.tape b{color:var(--o);font-weight:600;margin-right:5px}@keyframes tape{to{transform:translateX(-100%)}}@media(prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape ul{animation:none}.tape ul+ul{display:none}}
-main{max-width:1180px;margin:auto;padding:22px 18px 50px}header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 16px;margin-bottom:10px}h1{font:700 38px/1.1 var(--c);margin:0;color:var(--o)}h2{font:600 26px/1.2 var(--c);margin:0}.big{color:var(--o);margin:0 0 6px}h3{font:600 18px/1.3 var(--c);color:var(--m);margin:16px 0 2px}
-.player{position:sticky;top:42px;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}audio{display:block;width:100%}
-.note{padding:14px 0 14px 14px;border-left:3px solid transparent;border-bottom:1px solid var(--line);scroll-margin-top:122px}.note.on{border-left-color:var(--o);background:var(--panel)}.jump{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:44px;padding-right:10px}.jump span{font:500 17px var(--c);color:var(--o);font-variant-numeric:tabular-nums}
+.tape{position:sticky;top:0;z-index:3;height:46px;background:var(--bar);border-bottom:1px solid var(--o);overflow:hidden}.tape>div{width:2300px;animation:pan 150s ease-in-out infinite alternate}.tape:hover>div{animation-play-state:paused}@keyframes pan{0%,4%{transform:none}96%,to{transform:translateX(calc(100vw - 2300px))}}@media(prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape>div{animation:none}}
+.themes{display:flex;gap:4px;margin:8px 0 0 -8px}.themes button,#jump{font:500 16px var(--f);color:var(--m);background:none;border:0;cursor:pointer;min-height:44px;padding:0 10px;display:flex;align-items:center;gap:8px}.themes button[aria-pressed=true]{color:var(--t);text-decoration:underline;text-decoration-color:var(--o);text-underline-offset:6px;text-decoration-thickness:2px}.themes i{width:16px;height:16px;border-radius:50%;border:3px solid}
+#jump{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:4;background:var(--panel);color:var(--t);border:1px solid var(--o);border-radius:22px;padding:0 16px;font-weight:600}
+main{max-width:1180px;margin:auto;padding:22px 18px 90px}header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 16px;margin-bottom:10px}h1{font:700 38px/1.1 var(--c);margin:0;color:var(--h)}h2{font:600 26px/1.2 var(--c);margin:0}.big{color:var(--h);margin:0 0 6px}h3{font:600 18px/1.3 var(--c);color:var(--m);margin:16px 0 2px}
+.player{position:sticky;top:46px;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}audio{display:block;width:100%}
+.note{padding:14px 0 14px 14px;border-left:3px solid transparent;border-bottom:1px solid var(--line);scroll-margin-top:126px}.note.on{border-left-color:var(--o);background:var(--panel)}.jump{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:44px;padding-right:10px}.jump span{font:500 17px var(--c);color:var(--o);font-variant-numeric:tabular-nums}
 .note ul{margin:4px 0;padding-left:20px}.note li{margin:6px 0}.note li::marker{color:var(--o)}.note ul.chips{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px 16px;margin:2px 0 10px;font:500 20px/1.25 var(--c);font-variant-numeric:tabular-nums}.note .chips li{margin:0}.chips b{display:block;font:500 15px/1.3 var(--f);color:var(--m)}.chips span{display:block}.chips span,td span{white-space:nowrap}
 .go{display:flex;flex-wrap:wrap;gap:0 22px}.go a{padding:9px 0;font-weight:600;font-size:16px}
 .side>section,.links{margin-top:34px}.side article{padding:11px 0;border-bottom:1px solid var(--line)}.side article a{font-weight:600}table{width:100%;table-layout:fixed;border-collapse:collapse;font:500 18px/1.3 var(--c);font-variant-numeric:tabular-nums}td{padding:7px 0;border-bottom:1px solid var(--line)}td+td{text-align:right;padding-left:12px}td:first-child{width:42%}details{margin-top:8px}summary{cursor:pointer;min-height:44px;font-weight:600;line-height:44px;color:var(--o)}
-.links{border-top:1px solid var(--o);padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.links h2{font-size:21px;color:var(--o);margin-bottom:4px}.links a{display:block;padding:9px 0;color:var(--t);text-decoration:none;font-size:17px}.links a:hover{color:var(--o)}
+.links{scroll-margin-top:110px;border-top:1px solid var(--o);padding-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.links h2{font-size:21px;color:var(--h);margin-bottom:4px}.links a{display:block;padding:9px 0;color:var(--t);text-decoration:none;font-size:17px}.links a:hover{color:var(--o)}
 @media(min-width:900px){.cols{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:44px;align-items:start}.side>section:first-child{margin-top:12px}.links{grid-template-columns:repeat(4,1fr)}}
 section h2+audio{margin-top:10px}"""
 JS = """(function(){var a=document.getElementById('a'),n=[].slice.call(document.querySelectorAll('.note')),cur=-1,touched=0;
@@ -219,10 +223,17 @@ function T(k){return+n[k].dataset.t}
 ['touchmove','wheel'].forEach(function(e){addEventListener(e,function(){touched=Date.now()},{passive:true})});
 a.ontimeupdate=function(){var k=-1;for(var j=0;j<n.length;j++)if(a.currentTime>=T(j)-.3)k=j;if(k===cur)return;if(cur>=0)n[cur].classList.remove('on');cur=k;if(k<0)return;n[k].classList.add('on');
 if(!a.paused&&Date.now()-touched>8000)n[k].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
-n.forEach(function(e,k){e.querySelector('.jump').onclick=function(){a.currentTime=T(k);a.play()}})})();"""
+n.forEach(function(e,k){e.querySelector('.jump').onclick=function(){a.currentTime=T(k);a.play()}});
+var d=document.documentElement,b=[].slice.call(document.querySelectorAll('.themes button')),tape=document.querySelector('.tape>div'),shade='';
+function banner(){var w=d.dataset.theme==='light'?'light':'dark';if(!tape||w===shade)return;shade=w;tape.innerHTML='<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>';var s=document.createElement('script');s.async=true;s.src='https://s3.tradingview.com/external-embedding/embed-widget-tickers.js';s.text=JSON.stringify({symbols:JSON.parse(tape.dataset.symbols).map(function(x){return{proName:x[0],title:x[1]}}),colorTheme:w,locale:'en',largeChartUrl:'',isTransparent:true,showSymbolLogo:false});tape.firstChild.appendChild(s)}
+function theme(t){d.dataset.theme=t;b.forEach(function(x){x.setAttribute('aria-pressed',x.value===t)});document.querySelector('meta[name=theme-color]').content=getComputedStyle(d).getPropertyValue('--bg').trim();banner()}
+b.forEach(function(x){x.onclick=function(){theme(x.value);try{localStorage.setItem('theme',x.value)}catch(e){}}});theme(d.dataset.theme||'terminal');
+var j=document.getElementById('jump'),l=document.querySelector('.links'),low=false;
+new IntersectionObserver(function(e){low=e[0].isIntersecting;j.textContent=low?'\u2191 Top':'\u2193 Links'}).observe(l);
+j.onclick=function(){touched=Date.now();var how=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';low?scrollTo({top:0,behavior:how}):l.scrollIntoView({behavior:how})}})();"""
 def page(title, body, before=""):
     return (f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<meta name="robots" content="noindex"><meta name="theme-color" content="#000000"><title>{html.escape(title)}</title>'
+            f'<meta name="robots" content="noindex"><meta name="theme-color" content="#040403"><script>try{{document.documentElement.dataset.theme=localStorage.getItem("theme")||"terminal"}}catch(e){{}}</script><title>{html.escape(title)}</title>'
             f'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap"><style>{CSS}</style>{before}<main>{body}</main></html>')
 
 def check(ep):
@@ -292,11 +303,11 @@ def cmd_build():
         arrow, cls = ("\u25b2", "u") if c > 0 else ("\u25bc", "d") if c < 0 else ("", "")
         return f'<span class="{cls}">{arrow} {abs(c):.{1 if bp else 2}f}{" bp" if bp else "%"}</span>'
     def go(note):
-        out = [ft(note.get("ft_search"))]
-        for l in note.get("links", []): out.append(f'<a href="{x(l["url"], True)}">{x(l["label"])}</a>')
+        out = [f'<a href="{x(l["url"], True)}">{x(l["label"])}</a>' for l in note.get("links", [])] + [ft(note.get("ft_search"))]
         return f'<div class="go">{"".join(out)}</div>' if any(out) else ""
     def ft(q): return f'<a href="https://www.ft.com/search?{urllib.parse.urlencode({"q": q, "sort": "date"})}">Find this in the FT</a>' if q else ""
     b = [f'<header><h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p></header>'
+         '<div class="themes" role="group" aria-label="Theme"><button value="terminal"><i style="background:#f7a52b;border-color:#000"></i>Terminal</button><button value="midnight"><i style="background:#f0929d;border-color:#14171c"></i>Midnight</button><button value="light"><i style="background:#0b57d0;border-color:#e4e2da"></i>Light</button></div>'
          f'<div class="player"><audio id="a" controls preload="metadata" src="latest.mp3?{ep["date"]}-{now():%H%M}"></audio>'
          '</div><div class="cols"><section class="read">']
     for note in ep["notes"]:
@@ -315,15 +326,15 @@ def cmd_build():
         for g in dict.fromkeys(q["group"] for q in n["quotes"]):
             b.append(f"<div><h3>{g}</h3><table>" + "".join(f'<tr><td>{x(q["name"])}</td><td>{figure(q)}</td><td>{change(q)}</td></tr>' for q in n["quotes"] if q["group"] == g) + "</table></div>")
         t = dt.datetime.fromisoformat(n["snapshot_utc"])
-        b.append(f'</div><p class="m">All from CNBC, taken together at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close.</p></section>')
+        b.append(f'</div><p class="m">All from CNBC, taken together at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close. The moving banner is separate: it shows <a href="https://www.tradingview.com/" rel="noopener">live prices from TradingView</a>.</p></section>')
     if ep.get("causes"):
         b.append('<section><h2 class="big">What moved, and why</h2>' + "".join(f'<article><b>{x(c["move"])}</b><p>{x(c["why"])}</p><small>{x(c["confidence"].capitalize())}{": " + x(", ".join(c.get("sources", []))) if c.get("sources") else ""}</small></article>' for c in ep["causes"]) + "</section>")
     if ep.get("question"):
         ans = "".join(f"<p>{x(p)}</p>" for p in ep.get("answer", []))
         b.append(f'<section><h2 class="big">Today\'s question</h2><p>{x(ep["question"])}</p>' + (f"<details><summary>Show the answer</summary>{ans}</details>" if ans else "") + "</section>")
     b.append('</div></div><nav class="links">' + "".join(f'<section><h2>{x(g["title"])}</h2>' + "".join(f'<a href="{x(u, True)}" target="_blank" rel="noopener">{x(t)}</a>' for t, u in g["links"]) + "</section>" for g in load("links.json", [])) + "</nav>")
-    items = "".join(f'<li><b>{x(q["name"])}</b> {figure(q)}{" " + change(q) if q.get("change_bp", q.get("change_pct")) is not None else ""}</li>' for q in n["quotes"])
-    tape = f'<div class="tape"><ul>{items}</ul><ul aria-hidden="true">{items}</ul></div>' if items else ""
+    tape = f'<div class="tape" aria-label="Live prices"><div data-symbols="{x(json.dumps(CFG["banner"]), True)}"></div></div>'
+    b.append('<button id="jump">\u2193 Links</button>')
     (site / "index.html").write_text(page("Morning briefing", "".join(b) + f"<script>{JS}</script>", tape))
     (site / "links.txt").write_text("\n".join([r["url"] for r in reads] + ([pod["url"]] if pod else [])))
     (site / "date.txt").write_text(ep["date"])

@@ -88,5 +88,63 @@
     "medium": "highpass=f=95,equalizer=f=170:t=q:w=0.9:g=-4,equalizer=f=3200:t=q:w=1:g=-1.5,deesser=i=0.4,highshelf=f=9000:g=-3,aecho=1:1:13|21|34:0.10|0.07|0.05",
     "far": "highpass=f=120,equalizer=f=185:t=q:w=0.8:g=-7,equalizer=f=3200:t=q:w=1:g=-2.5,deesser=i=0.5,highshelf=f=8000:g=-5,aecho=1:1:13|23|37|53:0.20|0.15|0.11|0.08"
   },
-  "tts_backup_model": "gemini-3.8-flash-lite-tts"
+  "tts_backup_model": "gemini-3.8-flash-lite-tts",
+  "banner": [
+    [
+      "FOREXCOM:SPXUSD",
+      "S&P 500"
+    ],
+    [
+      "PEPPERSTONE:NAS100",
+      "Nasdaq 100"
+    ],
+    [
+      "BLACKBULL:US30",
+      "Dow"
+    ],
+    [
+      "CAPITALCOM:UK100",
+      "FTSE 100"
+    ],
+    [
+      "ICMARKETS:STOXX50",
+      "Euro Stoxx 50"
+    ],
+    [
+      "FXPRO:FRANCE40",
+      "CAC 40"
+    ],
+    [
+      "FOREXCOM:GER40",
+      "DAX"
+    ],
+    [
+      "SPREADEX:NIKKEI",
+      "Nikkei 225"
+    ],
+    [
+      "CAPITALCOM:OIL_BRENT",
+      "Brent"
+    ],
+    [
+      "TVC:USOIL",
+      "WTI"
+    ],
+    [
+      "CMCMARKETS:GOLD",
+      "Gold"
+    ],
+    [
+      "CAPITALCOM:COPPER",
+      "Copper"
+    ],
+    [
+      "FX:GBPUSD",
+      "GBP/USD"
+    ],
+    [
+      "FX:EURUSD",
+      "EUR/USD"
+    ]
+  ]
 }
