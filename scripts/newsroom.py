@@ -49,6 +49,7 @@ def quotes():
     rows = raw["FormattedQuoteResult"]["FormattedQuote"]
     save("data/raw_quotes.json", rows)
     before = {r["name"]: r for r in (load("data/numbers.json") or {}).get("quotes", [])}
+    history = load("data/history.json", {})  # our own record of CNBC prices: {name: {date: price}}
     out, problems = [], []
     for r in rows if isinstance(rows, list) else [rows]:
         if r.get("symbol") not in names: continue
@@ -69,6 +70,11 @@ def quotes():
             when = r.get("settleDate")
         row = {"group": group, "name": name, "last": last, "previous_close": round(base, 4),
                "as_of": when, "instrument": r.get("name")}
+        day, mine = when[:10], history.setdefault(name, {})
+        older = [d for d in mine if d < day]
+        if rolled and chg == 0 and older and (dt.date.fromisoformat(day) - dt.date.fromisoformat(max(older))).days <= 5:
+            base = mine[max(older)]; row["previous_close"] = base; row["change_from"] = f"our saved CNBC price for {max(older)}"; rolled = False
+        mine[day] = last; history[name] = dict(sorted(mine.items())[-40:])
         unknown = rolled and chg == 0  # the feed has reset, so the real move isn't known
         if unknown:
             row["previous_close"] = None; problems.append(f"{name}: level is fine, but its change isn't available")
@@ -80,6 +86,7 @@ def quotes():
             old = before.get(name, {}).get("instrument")
             row["contract_changed"] = bool(old and old != row["instrument"])
         out.append(row)
+    save("data/history.json", history)
     got = {r["name"] for r in out}
     problems += [f"{n}: missing" for _, n in names.values() if n not in got and not any(p.startswith(n + ":") for p in problems)]
     if not out: raise RuntimeError("No prices could be read: " + "; ".join(problems))
@@ -214,17 +221,23 @@ def chunks(segs, limit=1800):
 def cmd_build():
     ep = load("data/episode.json") or {}; check(ep)
     if not all(CFG["voices"].values()): raise SystemExit("Choose the voices first (config.json > voices)")
-    site = ROOT / "site"; site.mkdir(exist_ok=True); parts = []
+    site = ROOT / "site"; site.mkdir(exist_ok=True); parts, tested = [], []
     for i, (lang, text) in enumerate(chunks(ep["segments"])):
         raw, wav = site / f"{i}.raw.wav", site / f"{i}.wav"
         raw.write_bytes(speak(text, CFG["voices"][lang], CFG["style"][lang]))
-        ffmpeg("-i", raw, "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.6", "-ar", 44100, "-ac", 1, wav); raw.unlink(); parts.append(wav)
+        level = ",loudnorm=I=-16:TP=-1.5"
+        ffmpeg("-i", raw, "-af", CFG["mic_filters"][CFG["mic_distance"]] + level + ",apad=pad_dur=0.6", "-ar", 44100, "-ac", 1, wav)
+        if CFG.get("mic_test") and lang not in tested:
+            tested.append(lang)
+            for d, f in CFG["mic_filters"].items():
+                ffmpeg("-i", raw, "-t", 14, "-af", f + level, "-ar", 44100, "-ac", 1, "-b:a", "128k", site / f"mic-{lang}-{d}.mp3")
+        raw.unlink(); parts.append(wav)
     lst = site / "list.txt"; lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
     ffmpeg("-f", "concat", "-i", lst, "-b:a", "128k", site / "latest.mp3")
     for p in parts + [lst]: p.unlink()
     x, n = html.escape, load("data/numbers.json", {"quotes": []})
     n["quotes"] = [q for q in n["quotes"] if q["name"] not in ep.get("hide", [])]
-    day = dt.date.fromisoformat(ep["date"]); b = [f'<h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p><audio controls src="latest.mp3"></audio>']
+    day = dt.date.fromisoformat(ep["date"]); b = [f'<h1>Morning briefing</h1><p class="m">{day:%A} {day.day} {day:%B %Y}</p><audio controls src="latest.mp3?{ep["date"]}-{now():%H%M}"></audio>']
     reads = list(ep.get("reads", [])); pod = ep.get("podcast")
     if reads or pod:
         b.append("<h2>Reading list</h2>")
@@ -243,6 +256,8 @@ def cmd_build():
         t = dt.datetime.fromisoformat(n["snapshot_utc"])
         b.append(f'</table><p class="m">{x(n["source"])}, all taken at {t:%H:%M} UTC on {t.day} {t:%B}. Changes are against the previous close.</p>')
     if ep.get("question"): b.append(f'<h2>Today\'s question</h2><p>{x(ep["question"])}</p>')
+    if tested:
+        b.append("<h2>Microphone test</h2>" + "".join(f'<article><b>{"British" if l == "en" else "French"}, {d}</b><audio controls src="mic-{l}-{d}.mp3"></audio></article>' for l in tested for d in CFG["mic_filters"]))
     (site / "index.html").write_text(page("Morning briefing", "".join(b)))
     (site / "links.txt").write_text("\n".join([r["url"] for r in reads] + ([pod["url"]] if pod else [])))
     (site / "date.txt").write_text(ep["date"])

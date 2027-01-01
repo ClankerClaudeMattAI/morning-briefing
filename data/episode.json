@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-01",
+  "written_at": "2027-01-01T12:10:00+00:00",
+  "segments": [
+    {
+      "voice": "en",
+      "text": "Good morning, and a happy new year. It's Friday, the first of January. Most markets are shut today, so this is where they left things last night."
+    },
+    {
+      "voice": "en",
+      "text": "The S and P five hundred fell nought point nine per cent, its fourth loss in a row. The Nasdaq lost one per cent. Europe was calmer. The FTSE edged up a tenth of a per cent, and the CAC in Paris slipped three tenths."
+    },
+    {
+      "voice": "en",
+      "text": "The real action was elsewhere. Brent crude jumped almost seven per cent, to ninety dollars. Copper leapt ten per cent. And the ten year U.S. yield rose fourteen basis points, to five point two per cent. That is a very big day for a bond."
+    },
+    {
+      "voice": "en",
+      "text": "So, why? Start with oil. The New York Times reported that President Trump was weighing new strikes on Iran. Traders worry about the Strait of Hormuz, the narrow channel that so much of the world's oil sails through. Overnight, Mr Trump said nothing was imminent. So watch oil on Monday. If traders believe him, some of that jump should fade."
+    },
+    {
+      "voice": "en",
+      "text": "Now the link to bonds. Dearer oil pushes up inflation. Higher inflation makes the Federal Reserve more likely to keep raising rates. So investors want a better return for lending, and yields rise. Notice that the two year and the ten year yields rose by the same amount. This wasn't only about what the Fed does next month. Investors marked up borrowing costs across the board."
+    },
+    {
+      "voice": "en",
+      "text": "And that explains shares. When a government bond pays more than five per cent, risky things look less tempting. Oil, then bonds, then shares. One thread, three markets."
+    },
+    {
+      "voice": "en",
+      "text": "Copper is a separate story. Washington announced a surprise fifteen per cent tariff on imports of refined copper. Buyers fear a squeeze on supply, so the price shot up. Don't read that as a sign of a booming economy. It's a tax, not demand."
+    },
+    {
+      "voice": "en",
+      "text": "On to companies. The Wall Street Journal has a splendid piece on Weil Gotshal, the law firm that made its name handling other people's bankruptcies. It is now winding itself down, and former partners are hiring lawyers over who gets paid. It's on your reading list."
+    },
+    {
+      "voice": "en",
+      "text": "At home, energy bills go up today. The price cap has risen by twenty six per cent, though around twenty million households in England get a hundred pounds off. That matters for gilts as well, because it feeds straight into inflation. The ten year gilt yields about five point one per cent."
+    },
+    {
+      "voice": "en",
+      "text": "Abroad, Mr Trump has raised tariffs on Canadian cars. And the new year truce between Russia and Ukraine appears to be largely holding, though each side accuses the other of breaking it. Now, to France."
+    },
+    {
+      "voice": "fr",
+      "text": "Bonjour, et bonne année. La France commence deux mille vingt-sept avec un budget. C'est la première fois depuis la dissolution de deux mille vingt-quatre que les textes sont prêts au premier janvier."
+    },
+    {
+      "voice": "fr",
+      "text": "Le gouvernement veut ramener le déficit public de cinq virgule quatre à cinq pour cent du PIB. C'est un progrès, mais cela reste loin de la règle européenne des trois pour cent. Les marchés, eux, restent prudents. La France emprunte à dix ans à quatre virgule sept pour cent, soit près d'un point et demi de plus que l'Allemagne."
+    },
+    {
+      "voice": "fr",
+      "text": "Côté politique, Emmanuel Macron a présenté hier soir ses derniers vœux de président. La campagne s'accélère : le premier tour de la présidentielle aura lieu le onze avril, et le second le vingt-cinq."
+    },
+    {
+      "voice": "fr",
+      "text": "Enfin, la tempête Éric traverse le pays. La Gironde et les Landes passent en vigilance rouge ce soir pour pluie et inondations, et le trafic des trains est perturbé dans presque toutes les régions."
+    },
+    {
+      "voice": "en",
+      "text": "If you want something longer, this week's Rest Is Politics features two peace campaigners, one Israeli and one Palestinian, on reconciliation, and on what Northern Ireland can teach. The link is on your list."
+    },
+    {
+      "voice": "en",
+      "text": "Next week, two dates to remember. On Wednesday, inflation in the euro area. On Friday, the American jobs report, the last one before the Fed meets at the end of the month."
+    },
+    {
+      "voice": "en",
+      "text": "And your question for the weekend. Suppose Friday's jobs report is weak, but oil stays at ninety dollars. Which way should bond yields go, and why is that such an awkward mix for the Fed? That's your briefing. Good morning."
+    }
+  ],
+  "causes": [
+    {
+      "move": "Brent crude up 6.9%",
+      "why": "The New York Times reported that President Trump was weighing new strikes on Iran. He has since said nothing is imminent.",
+      "confidence": "widely reported",
+      "sources": [
+        "WSJ",
+        "AP",
+        "BBC"
+      ]
+    },
+    {
+      "move": "US 10-year yield up 14 bp",
+      "why": "Dearer oil raised worries about inflation and further Fed rate rises.",
+      "confidence": "widely reported",
+      "sources": [
+        "WSJ",
+        "AP"
+      ]
+    },
+    {
+      "move": "Copper up 10%",
+      "why": "A surprise 15% US tariff on refined copper imports.",
+      "confidence": "widely reported",
+      "sources": [
+        "WSJ",
+        "AP"
+      ]
+    },
+    {
+      "move": "S&P 500 down 0.9%",
+      "why": "Higher oil and yields made shares less attractive.",
+      "confidence": "widely reported",
+      "sources": [
+        "WSJ",
+        "AP"
+      ]
+    }
+  ],
+  "reads": [
+    {
+      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+      "source": "WSJ",
+      "why": "A famous restructuring law firm is closing, and former partners are fighting over who gets paid."
+    }
+  ],
+  "podcast": {
+    "title": "602. Can We Beat Polarisation and Build Peace in 2027?",
+    "summary": "An Israeli and a Palestinian peace campaigner on reconciliation, with lessons from Northern Ireland.",
+    "url": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics/id1611374685"
+  },
+  "hide": [],
+  "question": "Suppose Friday's jobs report is weak but oil stays at $90. Which way should bond yields go, and why is that an awkward mix for the Fed?"
+}

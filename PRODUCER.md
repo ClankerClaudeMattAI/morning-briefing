@@ -6,7 +6,7 @@
 4. Write `data/episode.json`, commit and push. That voices and publishes the episode.
 
 ## Rules
-- **Numbers:** only from `numbers.json`. Never take a price from an article. Leave out anything listed under `problems`; if only the change is unavailable (null), you may give the level. If `confirm_before_use` is true, find a second outlet reporting a move of similar size first. If none does, leave it out and add its name to `hide` in the episode, which removes it from the page. If the snapshot is over 2 hours old, say when it was taken. If `contract_changed` is true, say the contract rolled over.
+- **Numbers:** one source for every category, CNBC, and only through `numbers.json`. Never fill a gap from another outlet. Never take a price from an article. Leave out anything listed under `problems`; if only the change is unavailable (null), you may give the level. If `confirm_before_use` is true, find a second outlet reporting a move of similar size first. If none does, leave it out and add its name to `hide` in the episode, which removes it from the page. If the snapshot is over 2 hours old, say when it was taken. If `contract_changed` is true, say the contract rolled over.
 - **Closed markets:** shares show the last close; oil, gold, currencies and yields may be moving. Check `as_of` and say which is which. Note bank holidays.
 - **Causes:** label each `widely reported` (two or more independent outlets), `one source` (name it aloud) or `unclear`. If nobody credible has explained a move, say so. Two outlets carrying the same agency story count as one.
 - **WSJ:** only from `wsj_deals`, and only bankruptcies, major M&A or private equity. Usually 0 to 2. On a quiet day, include none. Never pad.
