@@ -1,0 +1,484 @@
+{
+  "episode": {
+    "date": "2027-01-01",
+    "written_at": "2027-01-01T12:10:00+00:00",
+    "segments": [
+      {
+        "voice": "en",
+        "text": "Good morning, and a happy new year. It's Friday, the first of January. Most markets are shut today, so this is where they left things last night."
+      },
+      {
+        "voice": "en",
+        "text": "The S and P five hundred fell nought point nine per cent, its fourth loss in a row. The Nasdaq lost one per cent. Europe was calmer. The FTSE edged up a tenth of a per cent, and the CAC in Paris slipped three tenths."
+      },
+      {
+        "voice": "en",
+        "text": "The real action was elsewhere. Brent crude jumped almost seven per cent, to ninety dollars. Copper leapt ten per cent. And the ten year U.S. yield rose fourteen basis points, to five point two per cent. That is a very big day for a bond."
+      },
+      {
+        "voice": "en",
+        "text": "So, why? Start with oil. The New York Times reported that President Trump was weighing new strikes on Iran. Traders worry about the Strait of Hormuz, the narrow channel that so much of the world's oil sails through. Overnight, Mr Trump said nothing was imminent. So watch oil on Monday. If traders believe him, some of that jump should fade."
+      },
+      {
+        "voice": "en",
+        "text": "Now the link to bonds. Dearer oil pushes up inflation. Higher inflation makes the Federal Reserve more likely to keep raising rates. So investors want a better return for lending, and yields rise. Notice that the two year and the ten year yields rose by the same amount. This wasn't only about what the Fed does next month. Investors marked up borrowing costs across the board."
+      },
+      {
+        "voice": "en",
+        "text": "And that explains shares. When a government bond pays more than five per cent, risky things look less tempting. Oil, then bonds, then shares. One thread, three markets."
+      },
+      {
+        "voice": "en",
+        "text": "Copper is a separate story. Washington announced a surprise fifteen per cent tariff on imports of refined copper. Buyers fear a squeeze on supply, so the price shot up. Don't read that as a sign of a booming economy. It's a tax, not demand."
+      },
+      {
+        "voice": "en",
+        "text": "On to companies. The Wall Street Journal has a splendid piece on Weil Gotshal, the law firm that made its name handling other people's bankruptcies. It is now winding itself down, and former partners are hiring lawyers over who gets paid. It's on your reading list."
+      },
+      {
+        "voice": "en",
+        "text": "At home, energy bills go up today. The price cap has risen by twenty six per cent, though around twenty million households in England get a hundred pounds off. That matters for gilts as well, because it feeds straight into inflation. The ten year gilt yields about five point one per cent."
+      },
+      {
+        "voice": "en",
+        "text": "Abroad, Mr Trump has raised tariffs on Canadian cars. And the new year truce between Russia and Ukraine appears to be largely holding, though each side accuses the other of breaking it. Now, to France."
+      },
+      {
+        "voice": "fr",
+        "text": "Bonjour, et bonne année. La France commence deux mille vingt-sept avec un budget. C'est la première fois depuis la dissolution de deux mille vingt-quatre que les textes sont prêts au premier janvier."
+      },
+      {
+        "voice": "fr",
+        "text": "Le gouvernement veut ramener le déficit public de cinq virgule quatre à cinq pour cent du PIB. C'est un progrès, mais cela reste loin de la règle européenne des trois pour cent. Les marchés, eux, restent prudents. La France emprunte à dix ans à quatre virgule sept pour cent, soit près d'un point et demi de plus que l'Allemagne."
+      },
+      {
+        "voice": "fr",
+        "text": "Côté politique, Emmanuel Macron a présenté hier soir ses derniers vœux de président. La campagne s'accélère : le premier tour de la présidentielle aura lieu le onze avril, et le second le vingt-cinq."
+      },
+      {
+        "voice": "fr",
+        "text": "Enfin, la tempête Éric traverse le pays. La Gironde et les Landes passent en vigilance rouge ce soir pour pluie et inondations, et le trafic des trains est perturbé dans presque toutes les régions."
+      },
+      {
+        "voice": "en",
+        "text": "If you want something longer, this week's Rest Is Politics features two peace campaigners, one Israeli and one Palestinian, on reconciliation, and on what Northern Ireland can teach. The link is on your list."
+      },
+      {
+        "voice": "en",
+        "text": "Next week, two dates to remember. On Wednesday, inflation in the euro area. On Friday, the American jobs report, the last one before the Fed meets at the end of the month."
+      },
+      {
+        "voice": "en",
+        "text": "That's your briefing. Good morning."
+      }
+    ],
+    "causes": [
+      {
+        "move": "Brent crude up 6.9%",
+        "why": "The New York Times reported that President Trump was weighing new strikes on Iran. He has since said nothing is imminent.",
+        "confidence": "widely reported",
+        "sources": [
+          "WSJ",
+          "AP",
+          "BBC"
+        ]
+      },
+      {
+        "move": "US 10-year yield up 14 bp",
+        "why": "Dearer oil raised worries about inflation and further Fed rate rises.",
+        "confidence": "widely reported",
+        "sources": [
+          "WSJ",
+          "AP"
+        ]
+      },
+      {
+        "move": "Copper up 10%",
+        "why": "A surprise 15% US tariff on refined copper imports.",
+        "confidence": "widely reported",
+        "sources": [
+          "WSJ",
+          "AP"
+        ]
+      },
+      {
+        "move": "S&P 500 down 0.9%",
+        "why": "Higher oil and yields made shares less attractive.",
+        "confidence": "widely reported",
+        "sources": [
+          "WSJ",
+          "AP"
+        ]
+      }
+    ],
+    "reads": [
+      {
+        "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+        "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+        "source": "WSJ",
+        "why": "A famous restructuring law firm is closing, and former partners are fighting over who gets paid."
+      }
+    ],
+    "podcast": {
+      "title": "602. Can We Beat Polarisation and Build Peace in 2027?",
+      "summary": "An Israeli and a Palestinian peace campaigner on reconciliation, with lessons from Northern Ireland.",
+      "url": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics/id1611374685"
+    },
+    "hide": [],
+    "question": "Suppose Friday's jobs report is weak but oil stays at $90. Which way should bond yields go, and why is that an awkward mix for the Fed?",
+    "notes": [
+      {
+        "heading": "Last night's markets",
+        "from": 0,
+        "figures": [
+          "S&P 500",
+          "Nasdaq",
+          "FTSE 100",
+          "CAC 40",
+          "Brent crude",
+          "Copper",
+          "US 10-year"
+        ],
+        "points": [
+          "US shares fell for a fourth day. Europe was calmer.",
+          "Oil, copper and bonds made the big moves. 14 basis points is 0.14 of a percentage point, which is a lot for a bond in one day."
+        ],
+        "ft_search": "US stocks oil Treasury yields"
+      },
+      {
+        "heading": "Why oil jumped",
+        "from": 3,
+        "figures": [
+          "Brent crude",
+          "WTI crude"
+        ],
+        "points": [
+          "Trump was reported to be weighing new strikes on Iran, which could disrupt oil passing through the Strait of Hormuz.",
+          "Overnight he said nothing was imminent, so some of the jump could fade on Monday."
+        ],
+        "ft_search": "oil Iran Hormuz"
+      },
+      {
+        "heading": "From oil to bonds to shares",
+        "from": 4,
+        "figures": [
+          "US 2-year",
+          "US 10-year",
+          "S&P 500"
+        ],
+        "points": [
+          "Dearer oil → higher inflation → more Fed rate rises → higher bond yields.",
+          "When bonds pay over 5%, shares look less tempting, so they fall."
+        ],
+        "ft_search": "Treasury yields Federal Reserve inflation"
+      },
+      {
+        "heading": "Copper: a tax, not a boom",
+        "from": 6,
+        "figures": [
+          "Copper"
+        ],
+        "points": [
+          "A surprise 15% US tariff on refined copper has buyers fearing a supply squeeze.",
+          "Rising copper often signals a strong economy. Not this time."
+        ],
+        "ft_search": "copper tariff"
+      },
+      {
+        "heading": "Companies: Weil Gotshal",
+        "from": 7,
+        "points": [
+          "The law firm known for handling bankruptcies is winding itself down.",
+          "Former partners are hiring lawyers over who gets paid."
+        ],
+        "ft_search": "Weil Gotshal",
+        "links": [
+          {
+            "label": "Read it in the WSJ",
+            "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4"
+          }
+        ]
+      },
+      {
+        "heading": "UK: energy bills",
+        "from": 8,
+        "figures": [
+          "UK 10-year"
+        ],
+        "points": [
+          "The price cap rises 26% today. About 20 million homes in England get £100 off.",
+          "Higher bills feed into inflation, which matters for gilts (UK government bonds)."
+        ],
+        "ft_search": "UK energy price cap inflation"
+      },
+      {
+        "heading": "World",
+        "from": 9,
+        "points": [
+          "Trump has raised tariffs on Canadian cars.",
+          "The Russia-Ukraine new year truce appears to be largely holding. Each side accuses the other of breaches."
+        ],
+        "ft_search": "Canada car tariffs"
+      },
+      {
+        "heading": "France : un budget à l'heure",
+        "from": 10,
+        "figures": [
+          "France 10-year",
+          "Germany 10-year",
+          "CAC 40"
+        ],
+        "points": [
+          "Premier budget prêt au 1er janvier depuis la dissolution de 2024. Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026.",
+          "Écart de taux avec l'Allemagne : 1,44 point. C'est la prime de risque de la France."
+        ],
+        "ft_search": "France budget bonds"
+      },
+      {
+        "heading": "France : politique et météo",
+        "from": 12,
+        "points": [
+          "Emmanuel Macron a présenté ses derniers vœux de président.",
+          "Présidentielle : premier tour le 11 avril, second tour le 25 avril.",
+          "Tempête Éric : vigilance rouge ce soir en Gironde et dans les Landes, trains perturbés."
+        ],
+        "ft_search": "French presidential election"
+      },
+      {
+        "heading": "Podcast and the week ahead",
+        "from": 14,
+        "points": [
+          "The Rest Is Politics: an Israeli and a Palestinian peace campaigner on reconciliation.",
+          "Wednesday 6 January: euro area inflation.",
+          "Friday 8 January: US jobs report, the last before the Fed meets on 26 and 27 January."
+        ],
+        "ft_search": "week ahead US jobs report"
+      }
+    ],
+    "answer": [
+      "Yields are pulled both ways. Weak jobs push them down, because investors expect the Fed to support the economy. Oil at $90 pushes them up, because it keeps inflation high.",
+      "The likeliest split: the 2-year yield falls more, as it follows the Fed's next moves, while the 10-year holds up better because it also carries the inflation worry. The gap between them widens, which is called a steeper curve.",
+      "It's awkward because the Fed has two goals, steady prices and healthy employment, and one main tool. Raising rates fights inflation but costs jobs. Cutting helps jobs but risks more inflation. The extreme version is called stagflation."
+    ]
+  },
+  "numbers": {
+    "snapshot_utc": "2027-01-01T12:07:47+00:00",
+    "source": "CNBC quotes",
+    "france_germany_spread_bp": 144.0,
+    "quotes": [
+      {
+        "group": "Shares",
+        "name": "S&P 500",
+        "last": 7265.61,
+        "previous_close": 7331.44,
+        "as_of": "2026-12-31",
+        "instrument": "S&P 500 Index",
+        "change_pct": -0.9
+      },
+      {
+        "group": "Shares",
+        "name": "Nasdaq",
+        "last": 24493.168,
+        "previous_close": 24729.819,
+        "as_of": "2026-12-31",
+        "instrument": "NASDAQ Composite",
+        "change_pct": -0.96
+      },
+      {
+        "group": "Shares",
+        "name": "Dow",
+        "last": 49520.78,
+        "previous_close": 49962.51,
+        "as_of": "2026-12-31",
+        "instrument": "Dow Jones Industrial Average",
+        "change_pct": -0.88
+      },
+      {
+        "group": "Shares",
+        "name": "FTSE 100",
+        "last": 10960.29,
+        "previous_close": 10948.63,
+        "as_of": "2026-12-31",
+        "instrument": "FTSE 100",
+        "change_pct": 0.11
+      },
+      {
+        "group": "Shares",
+        "name": "CAC 40",
+        "last": 8377.92,
+        "previous_close": 8405.01,
+        "as_of": "2026-12-31",
+        "instrument": "CAC 40 Index",
+        "change_pct": -0.32
+      },
+      {
+        "group": "Shares",
+        "name": "DAX",
+        "last": 26585.06,
+        "previous_close": 26493.64,
+        "as_of": "2026-12-30",
+        "instrument": "Germany DAX",
+        "change_pct": 0.35
+      },
+      {
+        "group": "Shares",
+        "name": "Nikkei 225",
+        "last": 61060.46,
+        "previous_close": 60755.81,
+        "as_of": "2026-12-30",
+        "instrument": "Nikkei 225 Index",
+        "change_pct": 0.5
+      },
+      {
+        "group": "Yields",
+        "name": "US 2-year",
+        "last": 4.983,
+        "previous_close": 4.839,
+        "as_of": "2026-12-31T14:30:00.000-0500",
+        "instrument": "U.S. 2 Year Treasury",
+        "change_bp": 14.4,
+        "confirm_before_use": true
+      },
+      {
+        "group": "Yields",
+        "name": "US 10-year",
+        "last": 5.2,
+        "previous_close": 5.056,
+        "as_of": "2026-12-31T14:30:00.000-0500",
+        "instrument": "U.S. 10 Year Treasury",
+        "change_bp": 14.4,
+        "confirm_before_use": true
+      },
+      {
+        "group": "Yields",
+        "name": "UK 10-year",
+        "last": 5.1391,
+        "previous_close": null,
+        "as_of": "2026-12-31T12:30:58.000+0000",
+        "instrument": "British 10 Year Gilt",
+        "change_bp": null
+      },
+      {
+        "group": "Yields",
+        "name": "Germany 10-year",
+        "last": 3.2873,
+        "previous_close": 3.294,
+        "as_of": "2026-12-31T08:06:32.000+0100",
+        "instrument": "German 10 Year Bond",
+        "change_bp": -0.7
+      },
+      {
+        "group": "Yields",
+        "name": "France 10-year",
+        "last": 4.7277,
+        "previous_close": 4.7265,
+        "as_of": "2027-01-01T08:06:23.000+0100",
+        "instrument": "France 10 Year Bond",
+        "change_bp": 0.1
+      },
+      {
+        "group": "Commodities",
+        "name": "Brent crude",
+        "last": 90.15,
+        "previous_close": 84.32,
+        "as_of": "2026-12-31",
+        "instrument": "ICE Brent Crude (Mar'27)",
+        "change_pct": 6.91,
+        "confirm_before_use": true,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "WTI crude",
+        "last": 80.64,
+        "previous_close": 76.36,
+        "as_of": "2026-12-31",
+        "instrument": "WTI Crude (Feb'27)",
+        "change_pct": 5.61,
+        "confirm_before_use": true,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "Gold",
+        "last": 3588.9,
+        "previous_close": 3533.6,
+        "as_of": "2026-12-31",
+        "instrument": "Gold COMEX (Feb'27)",
+        "change_pct": 1.56,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "Copper",
+        "last": 6.026,
+        "previous_close": 5.4795,
+        "as_of": "2026-12-31",
+        "instrument": "Copper (Mar'27)",
+        "change_pct": 9.97,
+        "confirm_before_use": true,
+        "contract_changed": false
+      },
+      {
+        "group": "Currencies",
+        "name": "Pound/dollar",
+        "last": 1.2675,
+        "previous_close": 1.267,
+        "as_of": "2027-01-01T07:00:00.000-0500",
+        "instrument": "GBP/USD",
+        "change_pct": 0.04
+      },
+      {
+        "group": "Currencies",
+        "name": "Euro/dollar",
+        "last": 1.054,
+        "previous_close": null,
+        "as_of": "2026-12-31T19:03:00.000-0500",
+        "instrument": "EUR/USD",
+        "change_pct": null
+      },
+      {
+        "group": "Currencies",
+        "name": "Dollar/yen",
+        "last": 162.97,
+        "previous_close": 162.44,
+        "as_of": "2026-12-31T16:59:00.000-0500",
+        "instrument": "USD/JPY",
+        "change_pct": 0.33
+      },
+      {
+        "group": "Currencies",
+        "name": "Dollar index",
+        "last": 107.44,
+        "previous_close": null,
+        "as_of": "2026-12-31",
+        "instrument": "ICE U.S. Dollar Index",
+        "change_pct": null
+      }
+    ],
+    "problems": [
+      "UK 10-year: level is fine, but its change isn't available",
+      "Euro/dollar: level is fine, but its change isn't available",
+      "Dollar index: level is fine, but its change isn't available"
+    ]
+  },
+  "starts": [
+    0.0,
+    9.9,
+    24.7,
+    40.9,
+    64.1,
+    89.9,
+    101.4,
+    118.4,
+    137.0,
+    157.4,
+    172.1,
+    182.1,
+    198.6,
+    208.6,
+    219.1,
+    233.3,
+    244.9
+  ]
+}
