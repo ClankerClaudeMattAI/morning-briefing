@@ -140,8 +140,7 @@
       ],
       "points": [
         "US shares fell for a fourth day. Europe was calmer.",
-        "The big moves were in oil, copper and bonds.",
-        "Basis point: a hundredth of a percentage point. 14 in a day is a lot for a bond."
+        "Oil, copper and bonds made the big moves. 14 basis points is 0.14 of a percentage point, which is a lot for a bond in one day."
       ],
       "ft_search": "US stocks oil Treasury yields"
     },
@@ -153,9 +152,8 @@
         "WTI crude"
       ],
       "points": [
-        "The New York Times reported that Trump was weighing new strikes on Iran.",
-        "The fear: disruption in the Strait of Hormuz, a narrow route for much of the world's oil.",
-        "Overnight, Trump said nothing was imminent. If traders believe him, some of the rise should fade on Monday."
+        "Trump was reported to be weighing new strikes on Iran, which could disrupt oil passing through the Strait of Hormuz.",
+        "Overnight he said nothing was imminent, so some of the jump could fade on Monday."
       ],
       "ft_search": "oil Iran Hormuz"
     },
@@ -169,8 +167,7 @@
       ],
       "points": [
         "Dearer oil → higher inflation → more Fed rate rises → higher bond yields.",
-        "The 2-year and 10-year yields rose equally, so borrowing costs moved up across the board.",
-        "With bonds paying over 5%, shares look less tempting, so they fall."
+        "When bonds pay over 5%, shares look less tempting, so they fall."
       ],
       "ft_search": "Treasury yields Federal Reserve inflation"
     },
@@ -181,9 +178,8 @@
         "Copper"
       ],
       "points": [
-        "The US announced a surprise 15% tariff on refined copper imports.",
-        "Buyers fear a supply squeeze, so the price shot up.",
-        "Copper often rises when the economy is strong. That isn't the reason this time."
+        "A surprise 15% US tariff on refined copper has buyers fearing a supply squeeze.",
+        "Rising copper often signals a strong economy. Not this time."
       ],
       "ft_search": "copper tariff"
     },
@@ -194,7 +190,13 @@
         "The law firm known for handling bankruptcies is winding itself down.",
         "Former partners are hiring lawyers over who gets paid."
       ],
-      "ft_search": "Weil Gotshal"
+      "ft_search": "Weil Gotshal",
+      "links": [
+        {
+          "label": "Read it in the WSJ",
+          "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4"
+        }
+      ]
     },
     {
       "heading": "UK: energy bills",
@@ -226,8 +228,7 @@
         "CAC 40"
       ],
       "points": [
-        "Premier budget prêt au 1er janvier depuis la dissolution de 2024.",
-        "Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026. La règle européenne est de 3 %.",
+        "Premier budget prêt au 1er janvier depuis la dissolution de 2024. Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026.",
         "Écart de taux avec l'Allemagne : 1,44 point. C'est la prime de risque de la France."
       ],
       "ft_search": "France budget bonds"

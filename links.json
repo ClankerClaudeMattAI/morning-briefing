@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Daily Games",
+    "links": [
+      [
+        "Wordle",
+        "https://www.nytimes.com/games/wordle/index.html"
+      ],
+      [
+        "Connections",
+        "https://www.nytimes.com/games/connections"
+      ],
+      [
+        "Krillion",
+        "https://krillion.io"
+      ],
+      [
+        "Chess Puzzle",
+        "https://www.chess.com/daily-chess-puzzle"
+      ],
+      [
+        "Tradle",
+        "https://oec.world/en/games/tradle"
+      ],
+      [
+        "Globle",
+        "https://globle-game.com/game"
+      ],
+      [
+        "Flagle",
+        "https://www.flagle.io"
+      ],
+      [
+        "GeoGuessr",
+        "https://www.geoguessr.com/free/start"
+      ]
+    ]
+  },
+  {
+    "title": "Geography Quizzes",
+    "links": [
+      [
+        "Capital Cities",
+        "https://www.sporcle.com/games/g/worldcapitals"
+      ],
+      [
+        "Flags",
+        "https://www.sporcle.com/games/g/flags"
+      ],
+      [
+        "Europe",
+        "https://www.geoguessr.com/vgp/3007"
+      ],
+      [
+        "Africa",
+        "https://www.geoguessr.com/vgp/3163"
+      ],
+      [
+        "Asia",
+        "https://www.geoguessr.com/vgp/3167"
+      ],
+      [
+        "North America",
+        "https://www.geoguessr.com/vgp/3015"
+      ],
+      [
+        "South America",
+        "https://www.geoguessr.com/vgp/3016"
+      ],
+      [
+        "Oceania",
+        "https://www.geoguessr.com/vgp/3341"
+      ],
+      [
+        "USA States",
+        "https://www.geoguessr.com/vgp/3003"
+      ]
+    ]
+  },
+  {
+    "title": "Finance & News",
+    "links": [
+      [
+        "Financial Times",
+        "https://www.ft.com"
+      ],
+      [
+        "Bloomberg Opening Trade",
+        "https://www.bloomberg.com/btv/series/the-opening-trade"
+      ],
+      [
+        "Bloomberg Open Interest",
+        "https://www.bloomberg.com/btv/series/open-interest"
+      ],
+      [
+        "WSJ Pro Bankruptcy",
+        "https://www.wsj.com/pro/bankruptcy"
+      ],
+      [
+        "France 2 20h",
+        "https://www.franceinfo.fr/replay-jt/france-2/20-heures/"
+      ]
+    ]
+  },
+  {
+    "title": "Useful Tools",
+    "links": [
+      [
+        "archive.is",
+        "https://archive.is"
+      ],
+      [
+        "pdf24.org",
+        "https://tools.pdf24.org/en/"
+      ],
+      [
+        "notube.net",
+        "https://notube.net/en/youtube-app-339"
+      ]
+    ]
+  }
+]
