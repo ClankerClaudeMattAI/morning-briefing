@@ -47,6 +47,7 @@ def quotes():
                                 "partnerId": 2, "fund": 1, "exthrs": 1, "output": "json"})
     raw = json.loads(http(CFG["quotes_url"] + "?" + q))
     rows = raw["FormattedQuoteResult"]["FormattedQuote"]
+    save("data/raw_quotes.json", rows)
     before = {r["name"]: r for r in (load("data/numbers.json") or {}).get("quotes", [])}
     out, problems = [], []
     for r in rows if isinstance(rows, list) else [rows]:
@@ -139,12 +140,18 @@ def ffmpeg(*a): subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *map(str, 
 
 def cmd_audition():
     site = ROOT / "site"; site.mkdir(exist_ok=True); cards, found = [], []
+    try: existing = {v.get("display_name"): v["id"] for v in gemini("/voices?type=prompted&page_size=200").get("voices", [])}
+    except RuntimeError as e: existing = {}; print(f"::warning::Could not list voices: {e}")
+    print("Already designed:", sorted(existing))
     for lang, code, sex in (("en", "en-GB", "male"), ("fr", "fr-FR", "female")):
         options = []
         for i, desc in enumerate(CFG["audition"][lang]):
+            name = f"Briefing {lang} {i+1}"
+            if name in existing:  # already designed on an earlier run
+                options.append((existing[name], desc, None)); continue
             try:
                 v = gemini("/voices", {"store": True, "voice": {"model": CFG["tts_model"], "type": "prompted",
-                    "display_name": f"Briefing {lang} {i+1}", "gender": sex, "language_code": code, "prompted": {"input": desc}}})
+                    "display_name": name, "gender": sex, "language_code": code, "prompted": {"input": desc}}})
                 v = v.get("voice", v); options.append((v["id"], desc, (v.get("sample_audio") or {}).get("data")))
             except (RuntimeError, KeyError) as e: print(f"::warning::Voice design {lang}{i+1}: {e}")
         if not options:  # designed voices unavailable: use Google's ready-made ones
