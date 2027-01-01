@@ -38,6 +38,9 @@
     "wsj_markets": [
       "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
     ],
+    "bankruptcy_filings": [
+      "https://bondoro.com/rss/"
+    ],
     "business": [
       "https://feeds.bbci.co.uk/news/business/rss.xml"
     ],
@@ -146,5 +149,7 @@
       "FX:EURUSD",
       "EUR/USD"
     ]
-  ]
+  ],
+  "audio_days": 7,
+  "site_url": "https://clankerclaudemattai.github.io/morning-briefing"
 }

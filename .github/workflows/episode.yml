@@ -16,6 +16,12 @@ jobs:
       - run: python3 scripts/newsroom.py build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Keep the archive
+        run: |
+          git config user.name briefing-bot
+          git config user.email briefing-bot@users.noreply.github.com
+          git add data/archive
+          git diff --cached --quiet || (git commit -m "Archive the episode" && git pull --rebase origin main && git push)
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
       - uses: actions/deploy-pages@v4
