@@ -1,0 +1,572 @@
+{
+  "fetched_utc": "2027-01-01T11:39:06+00:00",
+  "since": "2026-12-30T23:39:04+00:00",
+  "feeds": {
+    "wsj_deals": [
+      {
+        "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+        "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
+        "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+        "published": "2026-12-31T19:00:00+00:00"
+      },
+      {
+        "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+        "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
+        "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=pls_whats_news_us_business_f",
+        "published": "2026-12-31T02:00:00+00:00"
+      },
+      {
+        "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+        "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
+        "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+        "published": "2026-12-31T22:14:00+00:00"
+      }
+    ],
+    "wsj_markets": [
+      {
+        "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+        "summary": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+        "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+        "published": "2027-01-01T10:30:00+00:00"
+      },
+      {
+        "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+        "summary": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
+        "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
+        "published": "2027-01-01T02:00:00+00:00"
+      },
+      {
+        "title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
+        "summary": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
+        "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+        "published": "2027-01-01T00:05:00+00:00"
+      },
+      {
+        "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+        "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
+        "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+        "published": "2026-12-31T22:14:00+00:00"
+      },
+      {
+        "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+        "summary": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
+        "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+        "published": "2026-12-31T22:04:00+00:00"
+      },
+      {
+        "title": "Energy & Utilities Roundup: Market Talk",
+        "summary": "Gain insight on NRG, Pacific Gas and Electric and more in the latest Market Talks covering energy and Utilities.",
+        "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
+        "published": "2026-12-31T21:56:00+00:00"
+      },
+      {
+        "title": "Tech, Media & Telecom Roundup: Market Talk",
+        "summary": "Find insight on Reddit, tech stocks and more in the latest Market Talks covering technology, media and telecom.",
+        "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e7ef4ce0?mod=rss_markets_main",
+        "published": "2026-12-31T21:54:00+00:00"
+      },
+      {
+        "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+        "summary": "U.S. stocks fell on the final day of the year after news of potential new strikes on Iran pushed up oil prices and heightened concerns about more interest-rate hikes.",
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+        "published": "2026-12-31T21:26:00+00:00"
+      },
+      {
+        "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+        "summary": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
+        "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+        "published": "2026-12-31T21:09:00+00:00"
+      },
+      {
+        "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
+        "summary": "Oil futures settled sharply higher on reports that President Trump is considering a renewal of strikes against Iran.",
+        "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+        "published": "2026-12-31T20:58:00+00:00"
+      },
+      {
+        "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
+        "summary": "U.S. natural-gas futures settled lower to close out the year with a 27% loss as a mild start to the winter has kept a lid on heating demand, limiting typical seasonal withdrawals from storage.",
+        "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+        "published": "2026-12-31T20:53:00+00:00"
+      },
+      {
+        "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+        "summary": "U.S. Treasury yields jumped after news that President Trump was weighing a fresh round of strikes on Iran. The 10-year yield ended the year above 5% for the first time since 2001.",
+        "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+        "published": "2026-12-31T20:19:00+00:00"
+      },
+      {
+        "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+        "summary": "U.S. stocks were in the red on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+        "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+        "published": "2026-12-31T20:09:00+00:00"
+      },
+      {
+        "title": "Copper Jumps After U.S. Imposes New Tariff",
+        "summary": "Copper prices soared after the U.S. imposed a surprise 15% tariff on imports of the refined metal, triggering record intraday gains on renewed fears of a global supply squeeze.",
+        "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+        "published": "2026-12-31T20:02:00+00:00"
+      },
+      {
+        "title": "Gold and Silver Suffer Worst Years on Record",
+        "summary": "Gold and silver rose on the day, but suffered some of their worst years on record.",
+        "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+        "published": "2026-12-31T19:20:00+00:00"
+      },
+      {
+        "title": "Bitcoin Pares Gains From Year-End Quantum Rally",
+        "summary": "The bellwether cryptocurrency was 0.6% higher at $49,109 in afternoon trading, backing off of a rally that topped out over $51,000 overnight into morning trade.",
+        "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+        "published": "2026-12-31T19:17:00+00:00"
+      },
+      {
+        "title": "Auto & Transport Roundup: Market Talk",
+        "summary": "Find insight on Tesla and more in the latest Market Talks covering the auto and transport sector.",
+        "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main",
+        "published": "2026-12-31T17:25:00+00:00"
+      },
+      {
+        "title": "Bitcoin Has Flunked Every Test",
+        "summary": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
+        "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+        "published": "2026-12-31T10:30:00+00:00"
+      },
+      {
+        "title": "European Stock Indexes Mixed at Open",
+        "summary": "European stock indexes opened the last trading day of the year mixed. A sharp rise in oil prices weighed on energy-intensive stocks, and most sectors opened in the red.",
+        "url": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+        "published": "2026-12-31T08:32:00+00:00"
+      },
+      {
+        "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+        "summary": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran.",
+        "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+        "published": "2026-12-31T06:47:00+00:00"
+      },
+      {
+        "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+        "summary": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility.",
+        "url": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+        "published": "2026-12-31T03:45:00+00:00"
+      },
+      {
+        "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+        "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
+        "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+        "published": "2026-12-31T02:00:00+00:00"
+      },
+      {
+        "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+        "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
+        "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main",
+        "published": "2026-12-31T02:00:00+00:00"
+      },
+      {
+        "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+        "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
+        "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
+        "published": "2026-12-31T00:50:00+00:00"
+      }
+    ],
+    "business": [
+      {
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T10:43:50+00:00"
+      },
+      {
+        "title": "Energy bills are soaring - here are four things you can do",
+        "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+        "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T09:15:44+00:00"
+      },
+      {
+        "title": "It's now easier to end a subscription - here's how to do it",
+        "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T08:59:50+00:00"
+      },
+      {
+        "title": "Why it's getting easier to end your subscriptions",
+        "summary": "Why it's getting easier to end your subscriptions",
+        "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T06:41:47+00:00"
+      },
+      {
+        "title": "Could you be entitled to a £100 energy payment?",
+        "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+        "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T06:18:08+00:00"
+      },
+      {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T04:10:27+00:00"
+      },
+      {
+        "title": "Why has the US banned Chinese cars?",
+        "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T15:16:36+00:00"
+      },
+      {
+        "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+        "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+        "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T12:06:55+00:00"
+      },
+      {
+        "title": "Household energy bills forecast to fall in spring - but by just 1%",
+        "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T09:21:59+00:00"
+      },
+      {
+        "title": "Bet365 boss gets £276m payout but profits fall",
+        "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T08:11:04+00:00"
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T07:20:23+00:00"
+      },
+      {
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T01:52:39+00:00"
+      },
+      {
+        "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+        "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T00:07:05+00:00"
+      }
+    ],
+    "world": [
+      {
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T11:03:29+00:00"
+      },
+      {
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T10:41:37+00:00"
+      },
+      {
+        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+        "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T10:06:43+00:00"
+      },
+      {
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T06:13:43+00:00"
+      },
+      {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T04:10:27+00:00"
+      },
+      {
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T02:52:11+00:00"
+      },
+      {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T02:43:08+00:00"
+      },
+      {
+        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T01:08:55+00:00"
+      },
+      {
+        "title": "South Africans turn to drones to help tackle sky-high crime rate",
+        "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+        "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T00:38:44+00:00"
+      },
+      {
+        "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+        "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+        "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T22:01:34+00:00"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T21:12:28+00:00"
+      },
+      {
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T21:09:02+00:00"
+      },
+      {
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T20:15:31+00:00"
+      },
+      {
+        "title": "'This is no way to live': Cubans call for change after US strikes",
+        "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+        "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T17:51:20+00:00"
+      },
+      {
+        "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T17:09:13+00:00"
+      },
+      {
+        "title": "Why has the US banned Chinese cars?",
+        "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T15:16:36+00:00"
+      },
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T12:33:17+00:00"
+      },
+      {
+        "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+        "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T11:08:35+00:00"
+      },
+      {
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T10:52:37+00:00"
+      },
+      {
+        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+        "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T10:26:02+00:00"
+      },
+      {
+        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+        "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+        "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T10:11:44+00:00"
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T07:20:23+00:00"
+      },
+      {
+        "title": "Former Liberia vice-president ordered back to prison over drug charges",
+        "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T06:48:52+00:00"
+      },
+      {
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T01:52:39+00:00"
+      },
+      {
+        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+        "summary": "The latest attacks have drawn condemnation from countries around the world.",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T01:16:09+00:00"
+      }
+    ],
+    "uk_politics": [
+      {
+        "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
+        "summary": "Use our interactive tracker to explore the latest migration statistics for the UK",
+        "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T16:08:55+00:00"
+      },
+      {
+        "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+        "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+        "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T14:57:33+00:00"
+      }
+    ],
+    "france": [
+      {
+        "title": "En Grande-Bretagne, des rassemblements masculinistes inspirés des \"battles d'aura\" inquiètent les autorités",
+        "summary": "Des centaines d’adolescents se retrouvent dans des centres-villes britanniques pour des duels d’apparence, les \"mog battles\". La police a arrêté deux jeunes, soupçonnés de faire partie de la mouvance masculiniste.",
+        "url": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:32:53+00:00"
+      },
+      {
+        "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+        "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+        "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:21:19+00:00"
+      },
+      {
+        "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+        "summary": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 66 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T11:20:45+00:00"
+      },
+      {
+        "title": "Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
+        "summary": "Extensions d'aéroports, explosion du trafic, cabines de luxe… Alors que l'aviation s'est engagée à se décarboner, la cellule investigation de Radio France a enquêté sur les choix industriels et commerciaux qui compliquent cet objectif. Une trajectoire qui inquiète jusque dans les rangs du secteur.",
+        "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:48:49+00:00"
+      },
+      {
+        "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+        "summary": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:48:08+00:00"
+      },
+      {
+        "title": "La circulation des trains perturbée dans quasiment toutes les régions, en raison de la tempête Eric",
+        "summary": "Seules l'Occitanie et la région Provence-Alpes-Côte d'Azur sont pour l'instant épargnées.",
+        "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:39:36+00:00"
+      },
+      {
+        "title": "Plusieurs personnes se sont introduites dans une école en Alsace, des locaux techniques incendiés",
+        "summary": "Les salles de classe n'ont pas été touchées par les flammes. Pour autant, la mairie n'est pas en mesure de se prononcer sur \"les conditions de reprise des classes\" pour la rentrée scolaire lundi.",
+        "url": "https://www.franceinfo.fr/faits-divers/plusieurs-personnes-se-sont-introduites-dans-une-ecole-en-alsace-des-locaux-techniques-incendies_8352317.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:32:14+00:00"
+      },
+      {
+        "title": "\"Une commémoration peut faire sens pour certaines victimes et pas du tout pour d'autres\", selon une psychiatre qui accompagne des survivants du drame de Crans-Montana",
+        "summary": "Un an après l'incendie, qui a fait 41 morts et 115 blessés en Suisse au Nouvel-An 2026, une cérémonie d'hommage est organisée le 1er janvier.",
+        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/une-commemoration-peut-faire-sens-pour-certaines-victimes-et-pas-du-tout-pour-d-autres-selon-une-psychiatre-qui-accompagne-des-survivants-de-l-incendie-de-crans-montana_8352341.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:29:51+00:00"
+      },
+      {
+        "title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+        "summary": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations [ont été] commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
+        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:23:13+00:00"
+      },
+      {
+        "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+        "summary": "Dans un message publié par les médias d'Etat jeudi, l'ancien dirigeant de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\".",
+        "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:06:33+00:00"
+      },
+      {
+        "title": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
+        "summary": "Lors du dernier match de NBA de 2026 jeudi, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des Spurs et y a ajouté 13 rebonds et quatre contres.",
+        "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T10:03:25+00:00"
+      },
+      {
+        "title": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
+        "summary": "Le bouquet final du feu d'artifice a rendu hommage à l'artiste DJ Mehdi, disparu en 2011, en diffusant son titre \"Signatune\", l'un des hymnes de la French Touch.",
+        "url": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T09:57:11+00:00"
+      },
+      {
+        "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+        "summary": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais (…) son appréciation\" sur la sécurité du vote électronique avant la présidentielle et les législatives.",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T09:50:07+00:00"
+      },
+      {
+        "title": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
+        "summary": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
+        "url": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T09:35:48+00:00"
+      },
+      {
+        "title": "\"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
+        "summary": "Un an après le drame du Constellation, qui a fait 41 morts et 115 blessés, la station de ski suisse a retrouvé son effervescence hivernale. Mais entre les hommages aux victimes et l'envie de célébrer la nouvelle année, habitants et vacanciers ont vécu un réveillon bien particulier.",
+        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T09:22:23+00:00"
+      },
+      {
+        "title": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
+        "summary": "En passant au crible des millions d'images prises par les télescopes, l'intelligence artificielle permet aux astronomes d'identifier des objets célestes qui leur avaient jusqu'alors échappé. Certains pourraient même remettre en question notre compréhension de l'Univers. Dernier volet de notre série \"le monde et vous\" consacrée aux progrès scientifiques permis par l'IA en 2026.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T08:26:43+00:00"
+      },
+      {
+        "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
+        "summary": "Pour faire des économies, l'Assurance-maladie remboursera moins bien un certain nombre de médicaments et de soins. La plupart des mutuelles devraient compenser mais cela pourrait leur coûter plus d'un milliard d'euros.",
+        "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T08:15:29+00:00"
+      },
+      {
+        "title": "Les cours du pétrole repartent à la hausse face aux craintes de nouvelles frappes américaines sur l’Iran",
+        "summary": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T07:51:34+00:00"
+      },
+      {
+        "title": "\"Il est possible que le pire quinquennat de la Ve République soit le prochain\" : depuis la Guyane, Sébastien Lecornu défend le bilan d'Emmanuel Macron",
+        "summary": "Entre quelques chants et remerciements des troupes françaises opérant en Guyane, le chef du gouvernement s'est exprimé jeudi pour la première fois sur l'élection présidentielle de 2027.",
+        "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T07:31:36+00:00"
+      },
+      {
+        "title": "Effets biologiques, santé mentale, consommation à long terme... Quels sont vraiment les bienfaits du \"dry january\" ?",
+        "summary": "Lancé au Royaume-Uni en 2013 puis en 2020 en France, le défi du mois de janvier sans alcool a fait l'objet d'une vingtaine d'études scientifiques.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T07:22:45+00:00"
+      },
+      {
+        "title": "\"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
+        "summary": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains habitants de La Havane disent même regretter que les frappes américaines de lundi dernier n'aient rien changé.",
+        "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T07:09:20+00:00"
+      },
+      {
+        "title": "La France a des chances de compter 160 000 centenaires en 2070, comment expliquer cette explosion de la longévité ?",
+        "summary": "La France recense aujourd'hui 37 000 centenaires, contre 8 000 au début des années 2000. Progrès de la médecine, alimentation, lien social, plusieurs facteurs expliquent cette longévité.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T07:01:23+00:00"
+      },
+      {
+        "title": "Au Japon, les machines à pince des salles d’arcade permettent désormais de gagner de la nourriture",
+        "summary": "Face à la baisse du pouvoir d’achat, les Japonais sont de plus en plus nombreux à fréquenter les salles d’arcade pour tenter de gagner des produits alimentaires pour quelques centimes d’euro.",
+        "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-machines-a-pince-des-salles-d-arcade-permettent-desormais-de-gagner-de-la-nourriture_8324916.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T06:25:55+00:00"
+      },
+      {
+        "title": "Inscription sur les listes électorales, dépôt des candidatures, jours de vote... Découvrez les dates clés de l'élection présidentielle 2027",
+        "summary": "Les deux tours du scrutin ont été avancés aux 11 et 25 avril et une date limite pour les demandes de procuration a été instaurée pour la première fois.",
+        "url": "https://www.franceinfo.fr/elections/inscription-sur-les-listes-electorales-depot-des-candidatures-jours-de-vote-decouvrez-les-dates-cles-de-l-election-presidentielle-2027_8347166.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T06:04:42+00:00"
+      },
+      {
+        "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+        "summary": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+        "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T06:04:13+00:00"
+      }
+    ],
+    "rest_is_politics": []
+  },
+  "problems": []
+}
