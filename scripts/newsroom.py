@@ -28,7 +28,7 @@ def http(url, body=None, headers=None, tries=4):
                 return r.read()
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors="replace")[:400]
-            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1 or "per day" in msg:
                 raise RuntimeError(f"HTTP {e.code}: {msg}") from None
         except (urllib.error.URLError, TimeoutError) as e:
             if i == tries - 1: raise RuntimeError(str(e)) from None
@@ -140,12 +140,22 @@ def cmd_numbers():
     for p in n["problems"] + h["problems"]: print("::warning::" + p)
 
 # ---------- voices ----------
+MODEL = CFG["tts_model"]
 def gemini(path, body=None):
     return json.loads(http(API + path, body, {"x-goog-api-key": os.environ["GEMINI_API_KEY"]}))
 
 def speak(text, voice, style):
+    global MODEL
+    try: return speak_with(MODEL, text, voice, style)
+    except RuntimeError as e:
+        backup = CFG.get("tts_backup_model")
+        if "per day" not in str(e) or not backup or MODEL == backup: raise
+        print(f"::warning::Daily limit reached on {MODEL}; using {backup} for the rest"); MODEL = backup
+        return speak_with(MODEL, text, voice, style)
+
+def speak_with(model, text, voice, style):
     r = gemini("/interactions", {
-        "model": CFG["tts_model"],
+        "model": model,
         "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
                    "annotations": [{"type": "speech_metadata", "style": style}]}]}],
         "response_format": {"type": "audio"},
