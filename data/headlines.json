@@ -1,17 +1,115 @@
 {
-  "fetched_utc": "2027-01-01T13:44:07+00:00",
+  "fetched_utc": "2027-01-02T08:30:39+00:00",
   "since": "2027-01-01T12:10:00+00:00",
   "feeds": {
-    "wsj_deals": [],
+    "wsj_deals": [
+      {
+        "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+        "summary": "Injuries to five people were reported after JetBlue Flight 1784 from Cartagena, Colombia, suffered a landing-gear malfunction as it attempted to land in Florida.",
+        "url": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6?mod=pls_whats_news_us_business_f",
+        "published": "2027-01-02T01:19:00+00:00"
+      }
+    ],
     "wsj_markets": [],
-    "bankruptcy_filings": [],
+    "bankruptcy_filings": [
+      {
+        "title": "Filing Alert: uLab Systems Chapter 11",
+        "summary": "uLab Systems Files Chapter 11 in Western District of Tennessee",
+        "url": "https://bondoro.com/ulab-systems-filing-alert/",
+        "published": "2027-01-02T01:01:43+00:00"
+      },
+      {
+        "title": "Filing Alert: The Hotel at Times Square Affiliate Chapter 11",
+        "summary": "The Hotel at Times Square Files Chapter 11 in Southern District of New York",
+        "url": "https://bondoro.com/the-hotel-at-times-square-filing-alert/",
+        "published": "2027-01-02T00:30:36+00:00"
+      }
+    ],
     "business": [],
     "world": [
       {
-        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-        "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T08:23:17+00:00"
+      },
+      {
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T06:53:12+00:00"
+      },
+      {
+        "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+        "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T06:01:22+00:00"
+      },
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T03:28:53+00:00"
+      },
+      {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T02:33:52+00:00"
+      },
+      {
+        "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+        "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+        "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T01:47:25+00:00"
+      },
+      {
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T22:20:53+00:00"
+      },
+      {
+        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T21:48:47+00:00"
+      },
+      {
+        "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+        "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T19:52:32+00:00"
+      },
+      {
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T18:18:02+00:00"
+      },
+      {
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
         "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T13:10:09+00:00"
+        "published": "2027-01-01T17:37:50+00:00"
+      },
+      {
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T17:12:38+00:00"
+      },
+      {
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T15:21:46+00:00"
+      },
+      {
+        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+        "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+        "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T14:39:55+00:00"
       },
       {
         "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
@@ -20,55 +118,176 @@
         "published": "2027-01-01T12:16:53+00:00"
       }
     ],
-    "uk_politics": [],
+    "uk_politics": [
+      {
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T07:31:51+00:00"
+      },
+      {
+        "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+        "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-02T06:01:22+00:00"
+      },
+      {
+        "title": "Nigel Farage marries long-term partner Laure Ferrari",
+        "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+        "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T19:33:30+00:00"
+      }
+    ],
     "france": [
       {
-        "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
-        "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
-        "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T13:09:31+00:00"
+        "title": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+        "summary": "Les Landes et la Gironde ne sont plus en vigilance rouge et passent en vigilance orange \"pluie-inondation\".",
+        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T08:25:23+00:00"
       },
       {
-        "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
-        "summary": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 65 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
-        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T13:08:32+00:00"
+        "title": "Guerre au Moyen-Orient : les Etats-Unis ont ciblé le Guide suprême iranien, Mojtaba Khamenei, selon Donald Trump",
+        "summary": "Cité par le New York Times, le président américain n'a cependant pas pu préciser si le dirigeant iranien avait été tué ou non lors de ces frappes conjointes avec Israël.",
+        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T08:17:27+00:00"
       },
       {
-        "title": "L'Union européenne met fin progressivement à ses importations de GNL russe",
-        "summary": "Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU.",
-        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T13:04:54+00:00"
+        "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+        "summary": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.",
+        "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T07:16:44+00:00"
       },
       {
-        "title": "Sept blessés dont trois enfants, après un incendie d'origine pour l'instant inconnue dans un immeuble",
-        "summary": "Sept blessés sont en urgence relative, à Nanterre, jeudi 31 décembre. Trois enfants en bas âge font partie des victimes prises en charge. Un incendie est survenu dans un immeuble, au cours duquel une personne s'est défenestrée avec ses enfants. Les causes du sinistre sont encore indéterminées à ce stade.",
-        "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/sept-blesses-dont-trois-enfants-apres-un-incendie-d-origine-pour-l-instant-inconnue-dans-un-immeuble-3474140.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T12:53:59+00:00"
+        "title": "Tempête Eric : la Corse passe en vigilance orange “pluie-inondation”, comme la Gironde et les Landes, dont l’alerte rouge a été levée",
+        "summary": "Dans le sud-est de la France, six départements alpins demeurent en vigilance orange pour \"neige-verglas\" et \"avalanches\".",
+        "url": "https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T07:11:15+00:00"
       },
       {
-        "title": "Explosion lors d'un feu de joie pour le Nouvel An dans l'Oise : \"Aucune piste n'est écartée\" après un \"effet blast\"",
-        "summary": "Selon les premiers éléments de l'enquête, ce \"feu de joie\", au milieu de plusieurs bâtiments, \"a ravagé toutes les fenêtres des trois immeubles autour du City Stade\". Le bilan est d'au moins 36 blessés, dont six grièvement.",
-        "url": "https://www.franceinfo.fr/faits-divers/explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise-aucune-piste-n-est-ecartee-apres-un-effet-blast_8352422.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T12:48:42+00:00"
+        "title": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+        "summary": "C'est la plus importante campagne de frappes depuis février 2026. Donald Trump prévient qu'elle durera \"longtemps\" et que les négociations ne sont plus à l'ordre du jour. Téhéran a commencé à riposter en visant Israël et les pays du Golfe.",
+        "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T07:03:33+00:00"
       },
       {
-        "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
-        "summary": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
-        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T12:46:29+00:00"
+        "title": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+        "summary": "Ces nouvelles frappes d'envergure surviennent près d'un an après le début de la guerre le 28 février 2026.",
+        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T06:26:02+00:00"
       },
       {
-        "title": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
-        "summary": "Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police.",
-        "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T12:41:03+00:00"
+        "title": "De nouveaux épisodes des franchises Star Wars et Le Seigneur des anneaux, le nouveau film de Justine Triet, les biopics de Johnny Hallyday et Robert Badinter... Focus sur les films les plus attendus e",
+        "summary": "Matteu Maestracci évoque, avec la journaliste spécialisée Margaux Baralon, les principales sorties en salles attendues en 2027. Entre blockbusters américains et probables rendez-vous cannois.",
+        "url": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/de-nouveaux-episodes-des-franchises-star-wars-et-le-seigneur-des-anneaux-le-nouveau-film-de-justine-triet-les-biopics-de-johnny-hallyday-et-robert-badinter-focus-sur-les-films-les-plus-attendus-en-2027_8326446.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T06:24:51+00:00"
       },
       {
-        "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
-        "summary": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
-        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
-        "published": "2027-01-01T12:40:06+00:00"
+        "title": "Kvaratskhelia, Depay, Evra, Everton Santos : les meilleurs coups et les plus gros flops du Mercato d'hiver en Ligue 1",
+        "summary": "Depuis la première introduction du mercato d'hiver lors de la saison 1997-1998, les clubs de Ligue 1 (appelée Division 1 auparavant) ont pris l'habitude d'ajuster leurs effectifs, en fonction de leurs moyens mais aussi de leurs envies. Des transferts à la mi-saison qui peuvent être profitables, mais parfois qui s'avèrent être de véritables coups d'épée dans l'eau (crédits images : AFP).",
+        "url": "https://www.franceinfo.fr/sports/foot/mercato/kvaratskhelia-depay-evra-everton-santos-les-meilleurs-coups-et-les-plus-gros-flops-du-mercato-d-hiver-en-ligue-1_8348855.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T06:00:02+00:00"
+      },
+      {
+        "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+        "summary": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une cérémonie d'hommage aux victimes.",
+        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T05:52:24+00:00"
+      },
+      {
+        "title": "Tchernobyl, Léon Marchand, Céline Dion… Cinq documentaires marquants de 2026 à voir ou à revoir sur france.tv",
+        "summary": "Franceinfo a sélectionné cinq films ou séries documentaires consacrés aux événements ou aux thématiques qui ont fait l'actualité de l'année.",
+        "url": "https://www.franceinfo.fr/culture/cinema/documentaires/videos-tchernobyl-leon-marchand-celine-dion-cinq-documentaires-marquants-de-2026-a-voir-ou-a-revoir-sur-france-tv_8321481.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T05:50:36+00:00"
+      },
+      {
+        "title": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+        "summary": "La SNCF a annoncé une augmentation de 1,5% en moyenne des prix de ses trains Inoui. Ces tarifs entrent en vigueur dès le 2 janvier.",
+        "url": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T05:49:51+00:00"
+      },
+      {
+        "title": "\"You Can See Everything\", \"The Last Pickpocket in New York\", \"Les Cœurs affamés\"... Quels sont les films à voir (ou pas) cette semaine au cinéma ?",
+        "summary": "Découvrez les critiques de notre sélection des films sortis en salles le mercredi 30 décembre 2026.",
+        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-the-last-pickpocket-in-new-york-les-c-urs-affames-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8350331.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T05:00:03+00:00"
+      },
+      {
+        "title": "\"Le Fils idéal\" : Hirokazu Kore-eda s'empare de l'IA pour parler de ce qui fait de nous des humains",
+        "summary": "Le réalisateur japonais de 63 ans signe un film magnifique dans lequel il questionne notre humanité en mettant en scène un enfant robot dans une famille endeuillée.",
+        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/le-fils-ideal-hirokazu-kore-eda-s-empare-de-l-ia-pour-parler-de-ce-qui-fait-de-nous-des-humains_8349704.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-02T05:00:02+00:00"
+      },
+      {
+        "title": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+        "summary": "Les faits ont eu lieu après minuit dans l'appartement de la victime à Annemasse (Haute-Savoie), où elle se trouvait avec son conjoint.",
+        "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T21:45:04+00:00"
+      },
+      {
+        "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+        "summary": "Il s'agit d'une mesure de \"précaution\", a fait savoir, vendredi, le ministère des Affaires étrangères britannique.",
+        "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T20:05:37+00:00"
+      },
+      {
+        "title": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+        "summary": "Près de 150 personnes se sont retrouvées dans ses trois appartements mitoyens à Jouy-en-Josas (Yvelines) le soir du réveillon. Du mobilier a été jeté par les fenêtres, dans cette soirée qui était selon la propriétaire \"un événement commercial organisé\", avec une entrée payante à 20 euros.",
+        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T19:41:48+00:00"
+      },
+      {
+        "title": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+        "summary": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
+        "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T19:02:05+00:00"
+      },
+      {
+        "title": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
+        "summary": "Un homme a été grièvement blessé en tombant d'un toit dans la Manche. Une autre personne a également été blessée dans un accident causé par la chute d'un arbre.",
+        "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T18:43:37+00:00"
+      },
+      {
+        "title": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+        "summary": "Le nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).",
+        "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T18:26:53+00:00"
+      },
+      {
+        "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+        "summary": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+        "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T17:15:45+00:00"
+      },
+      {
+        "title": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
+        "summary": "L'adoption du budget 2027, le 18 décembre, a acté le passage de 10 à 20% de la TVA sur les abonnements aux chaînes payantes. Ces dernières commencent à réviser leurs tarifs à partir du 1er janvier.",
+        "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T17:06:55+00:00"
+      },
+      {
+        "title": "Le groupe britannique The Who annonce la sortie d'un album en 2027",
+        "summary": "Cette annonce intervient plus d'un an après la tournée d'adieu nord-américaine du groupe, baptisée \"The Song Is Over\", qui s'était achevée le 1er octobre 2025 en Californie.",
+        "url": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T16:57:34+00:00"
+      },
+      {
+        "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
+        "summary": "A l'occasion de la rentrée scolaire, la préfecture redoute \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
+        "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T16:41:52+00:00"
+      },
+      {
+        "title": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+        "summary": "Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.",
+        "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T16:31:35+00:00"
+      },
+      {
+        "title": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
+        "summary": "Les modèles électriques ont représenté 35% des ventes globales du marché de l'automobile en France. Leur succès est en partie dû à la flambée des prix de l'essence suite à la guerre au Moyen Orient.",
+        "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-[lestitres]",
+        "published": "2027-01-01T16:11:15+00:00"
       }
     ],
     "rest_is_politics": []

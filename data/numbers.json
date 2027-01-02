@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2027-01-01T13:44:07+00:00",
+  "snapshot_utc": "2027-01-02T08:30:39+00:00",
   "source": "CNBC quotes",
   "france_germany_spread_bp": 144.0,
   "quotes": [
@@ -116,12 +116,12 @@
     {
       "group": "Commodities",
       "name": "Brent crude",
-      "last": 90.15,
-      "previous_close": 84.32,
-      "as_of": "2026-12-31",
+      "last": 90.33,
+      "previous_close": 90.15,
+      "as_of": "2027-01-01",
       "instrument": "ICE Brent Crude (Mar'27)",
-      "change_pct": 6.91,
-      "confirm_before_use": true,
+      "change_from": "our saved CNBC price for 2026-12-31",
+      "change_pct": 0.2,
       "contract_changed": false
     },
     {
@@ -129,7 +129,7 @@
       "name": "WTI crude",
       "last": 80.64,
       "previous_close": 76.36,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "instrument": "WTI Crude (Feb'27)",
       "change_pct": 5.61,
       "confirm_before_use": true,
@@ -140,7 +140,7 @@
       "name": "Gold",
       "last": 3588.9,
       "previous_close": 3533.6,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "instrument": "Gold COMEX (Feb'27)",
       "change_pct": 1.56,
       "contract_changed": false
@@ -150,7 +150,7 @@
       "name": "Copper",
       "last": 6.026,
       "previous_close": 5.4795,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "instrument": "Copper (Mar'27)",
       "change_pct": 9.97,
       "confirm_before_use": true,
@@ -161,7 +161,7 @@
       "name": "Pound/dollar",
       "last": 1.2675,
       "previous_close": 1.267,
-      "as_of": "2027-01-01T08:00:00.000-0500",
+      "as_of": "2027-01-01T16:00:00.000-0500",
       "instrument": "GBP/USD",
       "change_pct": 0.04
     },
