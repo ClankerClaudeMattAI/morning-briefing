@@ -1,262 +1,237 @@
 {
-  "date": "2027-01-01",
-  "written_at": "2027-01-01T12:10:00+00:00",
-  "segments": [
-    {
-      "voice": "en",
-      "text": "Good morning, and a happy new year. It's Friday, the first of January. Most markets are shut today, so this is where they left things last night."
-    },
-    {
-      "voice": "en",
-      "text": "The S and P five hundred fell nought point nine per cent, its fourth loss in a row. The Nasdaq lost one per cent. Europe was calmer. The FTSE edged up a tenth of a per cent, and the CAC in Paris slipped three tenths."
-    },
-    {
-      "voice": "en",
-      "text": "The real action was elsewhere. Brent crude jumped almost seven per cent, to ninety dollars. Copper leapt ten per cent. And the ten year U.S. yield rose fourteen basis points, to five point two per cent. That is a very big day for a bond."
-    },
-    {
-      "voice": "en",
-      "text": "So, why? Start with oil. The New York Times reported that President Trump was weighing new strikes on Iran. Traders worry about the Strait of Hormuz, the narrow channel that so much of the world's oil sails through. Overnight, Mr Trump said nothing was imminent. So watch oil on Monday. If traders believe him, some of that jump should fade."
-    },
-    {
-      "voice": "en",
-      "text": "Now the link to bonds. Dearer oil pushes up inflation. Higher inflation makes the Federal Reserve more likely to keep raising rates. So investors want a better return for lending, and yields rise. Notice that the two year and the ten year yields rose by the same amount. This wasn't only about what the Fed does next month. Investors marked up borrowing costs across the board."
-    },
-    {
-      "voice": "en",
-      "text": "And that explains shares. When a government bond pays more than five per cent, risky things look less tempting. Oil, then bonds, then shares. One thread, three markets."
-    },
-    {
-      "voice": "en",
-      "text": "Copper is a separate story. Washington announced a surprise fifteen per cent tariff on imports of refined copper. Buyers fear a squeeze on supply, so the price shot up. Don't read that as a sign of a booming economy. It's a tax, not demand."
-    },
-    {
-      "voice": "en",
-      "text": "On to companies. The Wall Street Journal has a splendid piece on Weil Gotshal, the law firm that made its name handling other people's bankruptcies. It is now winding itself down, and former partners are hiring lawyers over who gets paid. It's on your reading list."
-    },
-    {
-      "voice": "en",
-      "text": "At home, energy bills go up today. The price cap has risen by twenty six per cent, though around twenty million households in England get a hundred pounds off. That matters for gilts as well, because it feeds straight into inflation. The ten year gilt yields about five point one per cent."
-    },
-    {
-      "voice": "en",
-      "text": "Abroad, Mr Trump has raised tariffs on Canadian cars. And the new year truce between Russia and Ukraine appears to be largely holding, though each side accuses the other of breaking it. Now, to France."
-    },
-    {
-      "voice": "fr",
-      "text": "Bonjour, et bonne année. La France commence deux mille vingt-sept avec un budget. C'est la première fois depuis la dissolution de deux mille vingt-quatre que les textes sont prêts au premier janvier."
-    },
-    {
-      "voice": "fr",
-      "text": "Le gouvernement veut ramener le déficit public de cinq virgule quatre à cinq pour cent du PIB. C'est un progrès, mais cela reste loin de la règle européenne des trois pour cent. Les marchés, eux, restent prudents. La France emprunte à dix ans à quatre virgule sept pour cent, soit près d'un point et demi de plus que l'Allemagne."
-    },
-    {
-      "voice": "fr",
-      "text": "Côté politique, Emmanuel Macron a présenté hier soir ses derniers vœux de président. La campagne s'accélère : le premier tour de la présidentielle aura lieu le onze avril, et le second le vingt-cinq."
-    },
-    {
-      "voice": "fr",
-      "text": "Enfin, la tempête Éric traverse le pays. La Gironde et les Landes passent en vigilance rouge ce soir pour pluie et inondations, et le trafic des trains est perturbé dans presque toutes les régions."
-    },
-    {
-      "voice": "en",
-      "text": "If you want something longer, this week's Rest Is Politics features two peace campaigners, one Israeli and one Palestinian, on reconciliation, and on what Northern Ireland can teach. The link is on your list."
-    },
-    {
-      "voice": "en",
-      "text": "Next week, two dates to remember. On Wednesday, inflation in the euro area. On Friday, the American jobs report, the last one before the Fed meets at the end of the month."
-    },
-    {
-      "voice": "en",
-      "text": "That's your briefing. Good morning."
-    }
-  ],
-  "causes": [
-    {
-      "move": "Brent crude up 6.9%",
-      "why": "The New York Times reported that President Trump was weighing new strikes on Iran. He has since said nothing is imminent.",
-      "confidence": "widely reported",
-      "sources": [
-        "WSJ",
-        "AP",
-        "BBC"
-      ]
-    },
-    {
-      "move": "US 10-year yield up 14 bp",
-      "why": "Dearer oil raised worries about inflation and further Fed rate rises.",
-      "confidence": "widely reported",
-      "sources": [
-        "WSJ",
-        "AP"
-      ]
-    },
-    {
-      "move": "Copper up 10%",
-      "why": "A surprise 15% US tariff on refined copper imports.",
-      "confidence": "widely reported",
-      "sources": [
-        "WSJ",
-        "AP"
-      ]
-    },
-    {
-      "move": "S&P 500 down 0.9%",
-      "why": "Higher oil and yields made shares less attractive.",
-      "confidence": "widely reported",
-      "sources": [
-        "WSJ",
-        "AP"
-      ]
-    }
-  ],
-  "reads": [
-    {
-      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
-      "source": "WSJ",
-      "why": "A famous restructuring law firm is closing, and former partners are fighting over who gets paid."
-    }
-  ],
-  "podcast": {
-    "title": "602. Can We Beat Polarisation and Build Peace in 2027?",
-    "summary": "An Israeli and a Palestinian peace campaigner on reconciliation, with lessons from Northern Ireland.",
-    "url": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics/id1611374685"
+ "date": "2027-01-02",
+ "written_at": "2027-01-02T08:48:13+00:00",
+ "segments": [
+  {
+   "voice": "en",
+   "text": "Good morning. It's Saturday, the second of January. One story leads today. The United States and Israel have gone back to bombing Iran, in what Reuters calls a major escalation of a ten month war."
   },
-  "hide": [],
-  "question": "Suppose Friday's jobs report is weak but oil stays at $90. Which way should bond yields go, and why is that an awkward mix for the Fed?",
-  "notes": [
+  {
+   "voice": "en",
+   "text": "The strikes came on Friday night, a day after President Trump said nothing was imminent. Explosions were reported in Tehran, Mashhad, Isfahan and other cities. Iran's supreme leader, Mojtaba Khamenei, was a target. Mr Trump told the New York Times he believed the strikes had killed him, but put the odds at fifty fifty, maybe seventy thirty. Nobody has confirmed it."
+  },
+  {
+   "voice": "en",
+   "text": "Iran has fired missiles at Israel, and at Gulf states that host American forces. And here is the part that matters most for markets. The Revolutionary Guards say no oil tanker may dock at terminals in the Gulf, or the Gulf of Oman, from half past one this afternoon, London time. Any terminal that disobeys, they say, becomes a target."
+  },
+  {
+   "voice": "en",
+   "text": "Now, the numbers, and there are no new ones. Markets were shut yesterday and it's the weekend, so these are Thursday's closing prices, from before the strikes. Brent crude stood at ninety dollars. The ten year U.S. yield was five point two per cent. The S and P five hundred finished at about seven thousand two hundred and seventy."
+  },
+  {
+   "voice": "en",
+   "text": "So what should you expect on Monday? Yesterday I said Thursday's jump in oil might fade if traders believed the president. That's now out of date. Analysts quoted by Reuters expect oil to open sharply higher. Some of the risk was already in the price, because reports of a strike came out before the close. What counts now is whether Iran hits ports and tankers."
+  },
+  {
+   "voice": "en",
+   "text": "Watch two other things. First, bonds. Dearer oil means more inflation, and so higher interest rates for longer. But frightened investors also like to buy government bonds, which pushes yields down. Those two forces will be fighting each other. Second, shares. They fell on Thursday on the mere threat of this."
+  },
+  {
+   "voice": "en",
+   "text": "Now, restructuring. There's a new Pari Passu edition, on GoTo Group. You may know it by its old name, LogMeIn. It sells phone systems, remote I.T. support and online meetings to small businesses, and it owns the password manager LastPass. Francisco Partners and Elliott bought it in twenty twenty for just over four billion dollars, and loaded it with about three billion of debt."
+  },
+  {
+   "voice": "en",
+   "text": "Then a lot went wrong at once. The pandemic boom in online meetings ended. Hackers broke into LastPass, the most valuable part. And interest rates rose, adding more than a hundred million dollars a year to the bill. So in early twenty twenty-four, lenders agreed to swap their old debt for new debt, worth less on paper, but with a stronger claim."
+  },
+  {
+   "voice": "en",
+   "text": "Here's the term to know. First out, and second out. Both groups share the same security, but if things go wrong, the first out lenders are paid in full before the second out lenders see a penny. According to Bloomberg Law, lenders who helped to negotiate the deal got better terms. The second out debt now trades at a small fraction of its face value. About two point seven billion dollars falls due in spring twenty twenty-eight, and Pari Passu expects another restructuring before then. The details of who got what are in the full article, for subscribers."
+  },
+  {
+   "voice": "en",
+   "text": "At home, Downing Street says Andy Burnham spoke to Mr Trump on Friday evening, and urged him to consider alternatives to military action. The B.B.C. has been told that British bases were not used. Embassy staff have been withdrawn from Tehran for now. For households, the worry is petrol, and it comes a day after energy bills went up."
+  },
+  {
+   "voice": "en",
+   "text": "In Washington, the new Congress meets tomorrow, with Democrats in the majority. Their leaders say they will bring forward legislation to end the war early next week. Now, to France."
+  },
+  {
+   "voice": "fr",
+   "text": "Bonjour. À Paris, le ministère des Affaires étrangères dit que ses ambassades et ses consulats au Moyen-Orient sont pleinement mobilisés pour aider les Français sur place."
+  },
+  {
+   "voice": "fr",
+   "text": "La tempête Éric, elle, s'éloigne peu à peu, mais elle laisse des traces. Ce matin à huit heures, trois cent cinquante mille foyers étaient encore privés d'électricité, selon Enedis. La Gironde et les Landes sont repassées de la vigilance rouge à l'orange, et la Corse est à son tour en alerte."
+  },
+  {
+   "voice": "fr",
+   "text": "En politique, le remaniement attendra. Une ministre, Sabrina Roubache, vient de démissionner, mais Sébastien Lecornu ne devrait pas revoir son équipe avant la fin du mois de février. L'idée est de finir d'abord les textes en cours au Parlement, puis de laisser partir ceux qui veulent faire campagne."
+  },
+  {
+   "voice": "fr",
+   "text": "Enfin, une bonne nouvelle pour l'automobile. Les ventes de voitures neuves ont progressé d'environ six et demi pour cent en deux mille vingt-six. Plus d'une sur trois était électrique. Le prix de l'essence, gonflé par la guerre, y est pour quelque chose. Mais le marché reste environ vingt pour cent sous son niveau de deux mille dix-neuf."
+  },
+  {
+   "voice": "en",
+   "text": "Finally, the days ahead. Today, half past one, the Iranian deadline for tankers. Monday, markets reopen. On Tuesday, inflation in France and Germany. Wednesday, inflation for the whole euro area. And on Friday, the American jobs report. That's your briefing. Good morning."
+  }
+ ],
+ "causes": [
+  {
+   "move": "Thursday's close: Brent at about $90",
+   "why": "Reports that Washington was weighing new strikes on Iran lifted oil before the holiday. The strikes came on Friday night, after markets had shut, so they aren't fully in this price.",
+   "confidence": "widely reported",
+   "sources": [
+    "Reuters",
+    "BBC",
+    "WSJ"
+   ]
+  },
+  {
+   "move": "Thursday's close: US 10-year yield at 5.20%",
+   "why": "Dearer oil raised worries about inflation and further Fed rate rises. There has been no trading since.",
+   "confidence": "widely reported",
+   "sources": [
+    "WSJ",
+    "AP"
+   ]
+  }
+ ],
+ "reads": [
+  {
+   "title": "GoTo Group: Down to Its Last Pass",
+   "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring",
+   "source": "Pari Passu",
+   "why": "How a software buyout ran into trouble, and why its lenders may soon be back at the table. The ending is for subscribers."
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+   "source": "BBC",
+   "why": "A clear summary of what is confirmed and what isn't."
+  }
+ ],
+ "podcast": null,
+ "notes": [
+  {
+   "heading": "US and Israel strike Iran again",
+   "from": 0,
+   "points": [
+    "Strikes hit Tehran, Mashhad, Isfahan and other cities on Friday night, a day after Trump said nothing was imminent.",
+    "Supreme Leader Mojtaba Khamenei was targeted. Trump says he believes he was killed, but nobody has confirmed it."
+   ],
+   "ft_search": "Iran strikes Khamenei",
+   "links": [
     {
-      "heading": "Last night's markets",
-      "from": 0,
-      "figures": [
-        "S&P 500",
-        "Nasdaq",
-        "FTSE 100",
-        "CAC 40",
-        "Brent crude",
-        "Copper",
-        "US 10-year"
-      ],
-      "points": [
-        "US shares fell for a fourth day. Europe was calmer.",
-        "Oil, copper and bonds made the big moves. 14 basis points is 0.14 of a percentage point, which is a lot for a bond in one day."
-      ],
-      "ft_search": "US stocks oil Treasury yields"
-    },
-    {
-      "heading": "Why oil jumped",
-      "from": 3,
-      "figures": [
-        "Brent crude",
-        "WTI crude"
-      ],
-      "points": [
-        "Trump was reported to be weighing new strikes on Iran, which could disrupt oil passing through the Strait of Hormuz.",
-        "Overnight he said nothing was imminent, so some of the jump could fade on Monday."
-      ],
-      "ft_search": "oil Iran Hormuz"
-    },
-    {
-      "heading": "From oil to bonds to shares",
-      "from": 4,
-      "figures": [
-        "US 2-year",
-        "US 10-year",
-        "S&P 500"
-      ],
-      "points": [
-        "Dearer oil → higher inflation → more Fed rate rises → higher bond yields.",
-        "When bonds pay over 5%, shares look less tempting, so they fall."
-      ],
-      "ft_search": "Treasury yields Federal Reserve inflation"
-    },
-    {
-      "heading": "Copper: a tax, not a boom",
-      "from": 6,
-      "figures": [
-        "Copper"
-      ],
-      "points": [
-        "A surprise 15% US tariff on refined copper has buyers fearing a supply squeeze.",
-        "Rising copper often signals a strong economy. Not this time."
-      ],
-      "ft_search": "copper tariff"
-    },
-    {
-      "heading": "Companies: Weil Gotshal",
-      "from": 7,
-      "points": [
-        "The law firm known for handling bankruptcies is winding itself down.",
-        "Former partners are hiring lawyers over who gets paid."
-      ],
-      "ft_search": "Weil Gotshal",
-      "links": [
-        {
-          "label": "Read it in the WSJ",
-          "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4"
-        }
-      ]
-    },
-    {
-      "heading": "UK: energy bills",
-      "from": 8,
-      "figures": [
-        "UK 10-year"
-      ],
-      "points": [
-        "The price cap rises 26% today. About 20 million homes in England get £100 off.",
-        "Higher bills feed into inflation, which matters for gilts (UK government bonds)."
-      ],
-      "ft_search": "UK energy price cap inflation"
-    },
-    {
-      "heading": "World",
-      "from": 9,
-      "points": [
-        "Trump has raised tariffs on Canadian cars.",
-        "The Russia-Ukraine new year truce appears to be largely holding. Each side accuses the other of breaches."
-      ],
-      "ft_search": "Canada car tariffs"
-    },
-    {
-      "heading": "France : un budget à l'heure",
-      "from": 10,
-      "figures": [
-        "France 10-year",
-        "Germany 10-year",
-        "CAC 40"
-      ],
-      "points": [
-        "Premier budget prêt au 1er janvier depuis la dissolution de 2024. Objectif de déficit : 5 % du PIB, contre 5,4 % en 2026.",
-        "Écart de taux avec l'Allemagne : 1,44 point. C'est la prime de risque de la France."
-      ],
-      "ft_search": "France budget bonds"
-    },
-    {
-      "heading": "France : politique et météo",
-      "from": 12,
-      "points": [
-        "Emmanuel Macron a présenté ses derniers vœux de président.",
-        "Présidentielle : premier tour le 11 avril, second tour le 25 avril.",
-        "Tempête Éric : vigilance rouge ce soir en Gironde et dans les Landes, trains perturbés."
-      ],
-      "ft_search": "French presidential election"
-    },
-    {
-      "heading": "Podcast and the week ahead",
-      "from": 14,
-      "points": [
-        "The Rest Is Politics: an Israeli and a Palestinian peace campaigner on reconciliation.",
-        "Wednesday 6 January: euro area inflation.",
-        "Friday 8 January: US jobs report, the last before the Fed meets on 26 and 27 January."
-      ],
-      "ft_search": "week ahead US jobs report"
+     "label": "Read it at the BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
     }
-  ],
-  "answer": [
-    "Yields are pulled both ways. Weak jobs push them down, because investors expect the Fed to support the economy. Oil at $90 pushes them up, because it keeps inflation high.",
-    "The likeliest split: the 2-year yield falls more, as it follows the Fed's next moves, while the 10-year holds up better because it also carries the inflation worry. The gap between them widens, which is called a steeper curve.",
-    "It's awkward because the Fed has two goals, steady prices and healthy employment, and one main tool. Raising rates fights inflation but costs jobs. Cutting helps jobs but risks more inflation. The extreme version is called stagflation."
-  ]
+   ]
+  },
+  {
+   "heading": "Iran's threat to oil ports",
+   "from": 2,
+   "points": [
+    "Iran has fired missiles at Israel and at Gulf states hosting US forces.",
+    "From 13:30 London time today, it says any Gulf oil terminal that lets a tanker dock becomes a target."
+   ],
+   "ft_search": "Iran tankers Gulf terminals"
+  },
+  {
+   "heading": "Markets: Thursday's close",
+   "from": 3,
+   "figures": [
+    "Brent crude",
+    "US 10-year",
+    "S&P 500"
+   ],
+   "points": [
+    "Nothing new here: these are the last closing prices, from before the strikes.",
+    "Brent's small change on this page is an adjustment to Thursday's closing price, not new trading."
+   ],
+   "ft_search": "oil price Iran"
+  },
+  {
+   "heading": "What to watch on Monday",
+   "from": 4,
+   "points": [
+    "Analysts expect oil to open sharply higher. Some of the risk was already priced in on Thursday.",
+    "Bonds are pulled two ways: inflation pushes yields up, while the rush to safety pushes them down."
+   ],
+   "ft_search": "oil bonds Iran markets"
+  },
+  {
+   "heading": "Restructuring: GoTo Group",
+   "from": 6,
+   "points": [
+    "Formerly LogMeIn, and owner of LastPass. Bought in 2020 by Francisco Partners and Elliott, with about $3bn of debt.",
+    "The end of the meetings boom, the LastPass hack and higher interest rates forced a debt swap in 2024."
+   ],
+   "ft_search": "GoTo LogMeIn debt",
+   "links": [
+    {
+     "label": "Read it in Pari Passu",
+     "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring"
+    }
+   ]
+  },
+  {
+   "heading": "First out, second out",
+   "from": 8,
+   "points": [
+    "Jargon: both groups share the same security, but first-out lenders are repaid in full before second-out lenders get anything.",
+    "About $2.7bn is due in spring 2028. Pari Passu expects another restructuring before then."
+   ],
+   "ft_search": "liability management exercise lenders",
+   "links": [
+    {
+     "label": "Read it in Pari Passu",
+     "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring"
+    }
+   ]
+  },
+  {
+   "heading": "UK: Burnham urges restraint",
+   "from": 9,
+   "points": [
+    "No 10 says he asked Trump to consider alternatives to military action. The BBC was told UK bases weren't used.",
+    "Embassy staff have been temporarily withdrawn from Tehran."
+   ],
+   "ft_search": "Burnham Trump Iran"
+  },
+  {
+   "heading": "Washington: a new Congress",
+   "from": 10,
+   "points": [
+    "Congress meets tomorrow with Democrats in the majority.",
+    "Their leaders plan legislation early next week to end the war."
+   ],
+   "ft_search": "Congress Democrats Iran war"
+  },
+  {
+   "heading": "France : diplomatie et tempête",
+   "from": 11,
+   "points": [
+    "Le Quai d'Orsay mobilise ses ambassades et consulats au Moyen-Orient pour aider les Français.",
+    "Tempête Éric : 350 000 foyers sans électricité à 8 h. Gironde, Landes et Corse en vigilance orange."
+   ],
+   "ft_search": "France Iran"
+  },
+  {
+   "heading": "France : remaniement et automobile",
+   "from": 13,
+   "points": [
+    "Pas de remaniement avant fin février, malgré la démission de Sabrina Roubache.",
+    "Ventes de voitures neuves : environ +6,5 % en 2026, dont 35 % d'électriques. Le marché reste environ 20 % sous 2019."
+   ],
+   "ft_search": "France car sales electric"
+  },
+  {
+   "heading": "The days ahead",
+   "from": 15,
+   "points": [
+    "Today, 13:30: Iran's tanker deadline. Monday: markets reopen.",
+    "Tuesday: French and German inflation. Wednesday: euro area inflation. Friday: US jobs report."
+   ],
+   "ft_search": "week ahead inflation jobs report"
+  }
+ ],
+ "hide": [],
+ "question": "GoTo sells software, not oil. How could a long rise in the oil price still make its 2028 debt harder to deal with?",
+ "answer": [
+  "Step one: dearer oil pushes up inflation, so the Federal Reserve keeps interest rates higher for longer, or raises them again.",
+  "Step two: higher rates hurt a company with a lot of debt twice. Interest on floating-rate loans rises, which leaves less cash in the business. And when the debt falls due, new lenders want a higher return, so replacing it costs more.",
+  "There's a third, slower effect. GoTo's customers are mostly small businesses. If energy bills squeeze them, they may cut their spending on software. A company far from the oil market can still be hit by it, through interest rates and through its customers."
+ ]
 }
