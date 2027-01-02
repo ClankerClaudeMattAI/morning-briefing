@@ -1,0 +1,458 @@
+{
+  "episode": {
+    "date": "2027-01-02",
+    "written_at": "2027-01-02T08:48:13+00:00",
+    "segments": [
+      {
+        "voice": "en",
+        "text": "Good morning. It's Saturday, the second of January. One story leads today. The United States and Israel have gone back to bombing Iran, in what Reuters calls a major escalation of a ten month war."
+      },
+      {
+        "voice": "en",
+        "text": "The strikes came on Friday night, a day after President Trump said nothing was imminent. Explosions were reported in Tehran, Mashhad, Isfahan and other cities. Iran's supreme leader, Mojtaba Khamenei, was a target. Mr Trump told the New York Times he believed the strikes had killed him, but put the odds at fifty fifty, maybe seventy thirty. Nobody has confirmed it."
+      },
+      {
+        "voice": "en",
+        "text": "Iran has fired missiles at Israel, and at Gulf states that host American forces. And here is the part that matters most for markets. The Revolutionary Guards say no oil tanker may dock at terminals in the Gulf, or the Gulf of Oman, from half past one this afternoon, London time. Any terminal that disobeys, they say, becomes a target."
+      },
+      {
+        "voice": "en",
+        "text": "Now, the numbers, and there are no new ones. Markets were shut yesterday and it's the weekend, so these are Thursday's closing prices, from before the strikes. Brent crude stood at ninety dollars. The ten year U.S. yield was five point two per cent. The S and P five hundred finished at about seven thousand two hundred and seventy."
+      },
+      {
+        "voice": "en",
+        "text": "So what should you expect on Monday? Yesterday I said Thursday's jump in oil might fade if traders believed the president. That's now out of date. Analysts quoted by Reuters expect oil to open sharply higher. Some of the risk was already in the price, because reports of a strike came out before the close. What counts now is whether Iran hits ports and tankers."
+      },
+      {
+        "voice": "en",
+        "text": "Watch two other things. First, bonds. Dearer oil means more inflation, and so higher interest rates for longer. But frightened investors also like to buy government bonds, which pushes yields down. Those two forces will be fighting each other. Second, shares. They fell on Thursday on the mere threat of this."
+      },
+      {
+        "voice": "en",
+        "text": "Now, restructuring. There's a new Pari Passu edition, on GoTo Group. You may know it by its old name, LogMeIn. It sells phone systems, remote I.T. support and online meetings to small businesses, and it owns the password manager LastPass. Francisco Partners and Elliott bought it in twenty twenty for just over four billion dollars, and loaded it with about three billion of debt."
+      },
+      {
+        "voice": "en",
+        "text": "Then a lot went wrong at once. The pandemic boom in online meetings ended. Hackers broke into LastPass, the most valuable part. And interest rates rose, adding more than a hundred million dollars a year to the bill. So in early twenty twenty-four, lenders agreed to swap their old debt for new debt, worth less on paper, but with a stronger claim."
+      },
+      {
+        "voice": "en",
+        "text": "Here's the term to know. First out, and second out. Both groups share the same security, but if things go wrong, the first out lenders are paid in full before the second out lenders see a penny. According to Bloomberg Law, lenders who helped to negotiate the deal got better terms. The second out debt now trades at a small fraction of its face value. About two point seven billion dollars falls due in spring twenty twenty-eight, and Pari Passu expects another restructuring before then. The details of who got what are in the full article, for subscribers."
+      },
+      {
+        "voice": "en",
+        "text": "At home, Downing Street says Andy Burnham spoke to Mr Trump on Friday evening, and urged him to consider alternatives to military action. The B.B.C. has been told that British bases were not used. Embassy staff have been withdrawn from Tehran for now. For households, the worry is petrol, and it comes a day after energy bills went up."
+      },
+      {
+        "voice": "en",
+        "text": "In Washington, the new Congress meets tomorrow, with Democrats in the majority. Their leaders say they will bring forward legislation to end the war early next week. Now, to France."
+      },
+      {
+        "voice": "fr",
+        "text": "Bonjour. À Paris, le ministère des Affaires étrangères dit que ses ambassades et ses consulats au Moyen-Orient sont pleinement mobilisés pour aider les Français sur place."
+      },
+      {
+        "voice": "fr",
+        "text": "La tempête Éric, elle, s'éloigne peu à peu, mais elle laisse des traces. Ce matin à huit heures, trois cent cinquante mille foyers étaient encore privés d'électricité, selon Enedis. La Gironde et les Landes sont repassées de la vigilance rouge à l'orange, et la Corse est à son tour en alerte."
+      },
+      {
+        "voice": "fr",
+        "text": "En politique, le remaniement attendra. Une ministre, Sabrina Roubache, vient de démissionner, mais Sébastien Lecornu ne devrait pas revoir son équipe avant la fin du mois de février. L'idée est de finir d'abord les textes en cours au Parlement, puis de laisser partir ceux qui veulent faire campagne."
+      },
+      {
+        "voice": "fr",
+        "text": "Enfin, une bonne nouvelle pour l'automobile. Les ventes de voitures neuves ont progressé d'environ six et demi pour cent en deux mille vingt-six. Plus d'une sur trois était électrique. Le prix de l'essence, gonflé par la guerre, y est pour quelque chose. Mais le marché reste environ vingt pour cent sous son niveau de deux mille dix-neuf."
+      },
+      {
+        "voice": "en",
+        "text": "Finally, the days ahead. Today, half past one, the Iranian deadline for tankers. Monday, markets reopen. On Tuesday, inflation in France and Germany. Wednesday, inflation for the whole euro area. And on Friday, the American jobs report. That's your briefing. Good morning."
+      }
+    ],
+    "causes": [
+      {
+        "move": "Thursday's close: Brent at about $90",
+        "why": "Reports that Washington was weighing new strikes on Iran lifted oil before the holiday. The strikes came on Friday night, after markets had shut, so they aren't fully in this price.",
+        "confidence": "widely reported",
+        "sources": [
+          "Reuters",
+          "BBC",
+          "WSJ"
+        ]
+      },
+      {
+        "move": "Thursday's close: US 10-year yield at 5.20%",
+        "why": "Dearer oil raised worries about inflation and further Fed rate rises. There has been no trading since.",
+        "confidence": "widely reported",
+        "sources": [
+          "WSJ",
+          "AP"
+        ]
+      }
+    ],
+    "reads": [
+      {
+        "title": "GoTo Group: Down to Its Last Pass",
+        "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring",
+        "source": "Pari Passu",
+        "why": "How a software buyout ran into trouble, and why its lenders may soon be back at the table. The ending is for subscribers."
+      },
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+        "source": "BBC",
+        "why": "A clear summary of what is confirmed and what isn't."
+      }
+    ],
+    "podcast": null,
+    "notes": [
+      {
+        "heading": "US and Israel strike Iran again",
+        "from": 0,
+        "points": [
+          "Strikes hit Tehran, Mashhad, Isfahan and other cities on Friday night, a day after Trump said nothing was imminent.",
+          "Supreme Leader Mojtaba Khamenei was targeted. Trump says he believes he was killed, but nobody has confirmed it."
+        ],
+        "ft_search": "Iran strikes Khamenei",
+        "links": [
+          {
+            "label": "Read it at the BBC",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+          }
+        ]
+      },
+      {
+        "heading": "Iran's threat to oil ports",
+        "from": 2,
+        "points": [
+          "Iran has fired missiles at Israel and at Gulf states hosting US forces.",
+          "From 13:30 London time today, it says any Gulf oil terminal that lets a tanker dock becomes a target."
+        ],
+        "ft_search": "Iran tankers Gulf terminals"
+      },
+      {
+        "heading": "Markets: Thursday's close",
+        "from": 3,
+        "figures": [
+          "Brent crude",
+          "US 10-year",
+          "S&P 500"
+        ],
+        "points": [
+          "Nothing new here: these are the last closing prices, from before the strikes.",
+          "Brent's small change on this page is an adjustment to Thursday's closing price, not new trading."
+        ],
+        "ft_search": "oil price Iran"
+      },
+      {
+        "heading": "What to watch on Monday",
+        "from": 4,
+        "points": [
+          "Analysts expect oil to open sharply higher. Some of the risk was already priced in on Thursday.",
+          "Bonds are pulled two ways: inflation pushes yields up, while the rush to safety pushes them down."
+        ],
+        "ft_search": "oil bonds Iran markets"
+      },
+      {
+        "heading": "Restructuring: GoTo Group",
+        "from": 6,
+        "points": [
+          "Formerly LogMeIn, and owner of LastPass. Bought in 2020 by Francisco Partners and Elliott, with about $3bn of debt.",
+          "The end of the meetings boom, the LastPass hack and higher interest rates forced a debt swap in 2024."
+        ],
+        "ft_search": "GoTo LogMeIn debt",
+        "links": [
+          {
+            "label": "Read it in Pari Passu",
+            "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring"
+          }
+        ]
+      },
+      {
+        "heading": "First out, second out",
+        "from": 8,
+        "points": [
+          "Jargon: both groups share the same security, but first-out lenders are repaid in full before second-out lenders get anything.",
+          "About $2.7bn is due in spring 2028. Pari Passu expects another restructuring before then."
+        ],
+        "ft_search": "liability management exercise lenders",
+        "links": [
+          {
+            "label": "Read it in Pari Passu",
+            "url": "https://restructuringnewsletter.com/p/goto-logmein-restructuring"
+          }
+        ]
+      },
+      {
+        "heading": "UK: Burnham urges restraint",
+        "from": 9,
+        "points": [
+          "No 10 says he asked Trump to consider alternatives to military action. The BBC was told UK bases weren't used.",
+          "Embassy staff have been temporarily withdrawn from Tehran."
+        ],
+        "ft_search": "Burnham Trump Iran"
+      },
+      {
+        "heading": "Washington: a new Congress",
+        "from": 10,
+        "points": [
+          "Congress meets tomorrow with Democrats in the majority.",
+          "Their leaders plan legislation early next week to end the war."
+        ],
+        "ft_search": "Congress Democrats Iran war"
+      },
+      {
+        "heading": "France : diplomatie et tempête",
+        "from": 11,
+        "points": [
+          "Le Quai d'Orsay mobilise ses ambassades et consulats au Moyen-Orient pour aider les Français.",
+          "Tempête Éric : 350 000 foyers sans électricité à 8 h. Gironde, Landes et Corse en vigilance orange."
+        ],
+        "ft_search": "France Iran"
+      },
+      {
+        "heading": "France : remaniement et automobile",
+        "from": 13,
+        "points": [
+          "Pas de remaniement avant fin février, malgré la démission de Sabrina Roubache.",
+          "Ventes de voitures neuves : environ +6,5 % en 2026, dont 35 % d'électriques. Le marché reste environ 20 % sous 2019."
+        ],
+        "ft_search": "France car sales electric"
+      },
+      {
+        "heading": "The days ahead",
+        "from": 15,
+        "points": [
+          "Today, 13:30: Iran's tanker deadline. Monday: markets reopen.",
+          "Tuesday: French and German inflation. Wednesday: euro area inflation. Friday: US jobs report."
+        ],
+        "ft_search": "week ahead inflation jobs report"
+      }
+    ],
+    "hide": [],
+    "question": "GoTo sells software, not oil. How could a long rise in the oil price still make its 2028 debt harder to deal with?",
+    "answer": [
+      "Step one: dearer oil pushes up inflation, so the Federal Reserve keeps interest rates higher for longer, or raises them again.",
+      "Step two: higher rates hurt a company with a lot of debt twice. Interest on floating-rate loans rises, which leaves less cash in the business. And when the debt falls due, new lenders want a higher return, so replacing it costs more.",
+      "There's a third, slower effect. GoTo's customers are mostly small businesses. If energy bills squeeze them, they may cut their spending on software. A company far from the oil market can still be hit by it, through interest rates and through its customers."
+    ]
+  },
+  "numbers": {
+    "snapshot_utc": "2027-01-02T08:30:39+00:00",
+    "source": "CNBC quotes",
+    "france_germany_spread_bp": 144.0,
+    "quotes": [
+      {
+        "group": "Shares",
+        "name": "S&P 500",
+        "last": 7265.61,
+        "previous_close": 7331.44,
+        "as_of": "2026-12-31",
+        "instrument": "S&P 500 Index",
+        "change_pct": -0.9
+      },
+      {
+        "group": "Shares",
+        "name": "Nasdaq",
+        "last": 24493.168,
+        "previous_close": 24729.819,
+        "as_of": "2026-12-31",
+        "instrument": "NASDAQ Composite",
+        "change_pct": -0.96
+      },
+      {
+        "group": "Shares",
+        "name": "Dow",
+        "last": 49520.78,
+        "previous_close": 49962.51,
+        "as_of": "2026-12-31",
+        "instrument": "Dow Jones Industrial Average",
+        "change_pct": -0.88
+      },
+      {
+        "group": "Shares",
+        "name": "FTSE 100",
+        "last": 10960.29,
+        "previous_close": 10948.63,
+        "as_of": "2026-12-31",
+        "instrument": "FTSE 100",
+        "change_pct": 0.11
+      },
+      {
+        "group": "Shares",
+        "name": "CAC 40",
+        "last": 8377.92,
+        "previous_close": 8405.01,
+        "as_of": "2026-12-31",
+        "instrument": "CAC 40 Index",
+        "change_pct": -0.32
+      },
+      {
+        "group": "Shares",
+        "name": "DAX",
+        "last": 26585.06,
+        "previous_close": 26493.64,
+        "as_of": "2026-12-30",
+        "instrument": "Germany DAX",
+        "change_pct": 0.35
+      },
+      {
+        "group": "Shares",
+        "name": "Nikkei 225",
+        "last": 61060.46,
+        "previous_close": 60755.81,
+        "as_of": "2026-12-30",
+        "instrument": "Nikkei 225 Index",
+        "change_pct": 0.5
+      },
+      {
+        "group": "Yields",
+        "name": "US 2-year",
+        "last": 4.983,
+        "previous_close": 4.839,
+        "as_of": "2026-12-31T14:30:00.000-0500",
+        "instrument": "U.S. 2 Year Treasury",
+        "change_bp": 14.4,
+        "confirm_before_use": true
+      },
+      {
+        "group": "Yields",
+        "name": "US 10-year",
+        "last": 5.2,
+        "previous_close": 5.056,
+        "as_of": "2026-12-31T14:30:00.000-0500",
+        "instrument": "U.S. 10 Year Treasury",
+        "change_bp": 14.4,
+        "confirm_before_use": true
+      },
+      {
+        "group": "Yields",
+        "name": "UK 10-year",
+        "last": 5.1391,
+        "previous_close": null,
+        "as_of": "2026-12-31T12:30:58.000+0000",
+        "instrument": "British 10 Year Gilt",
+        "change_bp": null
+      },
+      {
+        "group": "Yields",
+        "name": "Germany 10-year",
+        "last": 3.2873,
+        "previous_close": 3.294,
+        "as_of": "2026-12-31T08:06:32.000+0100",
+        "instrument": "German 10 Year Bond",
+        "change_bp": -0.7
+      },
+      {
+        "group": "Yields",
+        "name": "France 10-year",
+        "last": 4.7277,
+        "previous_close": 4.7265,
+        "as_of": "2027-01-01T08:06:23.000+0100",
+        "instrument": "France 10 Year Bond",
+        "change_bp": 0.1
+      },
+      {
+        "group": "Commodities",
+        "name": "Brent crude",
+        "last": 90.33,
+        "previous_close": 90.15,
+        "as_of": "2027-01-01",
+        "instrument": "ICE Brent Crude (Mar'27)",
+        "change_from": "our saved CNBC price for 2026-12-31",
+        "change_pct": 0.2,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "WTI crude",
+        "last": 80.64,
+        "previous_close": 76.36,
+        "as_of": "2027-01-01",
+        "instrument": "WTI Crude (Feb'27)",
+        "change_pct": 5.61,
+        "confirm_before_use": true,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "Gold",
+        "last": 3588.9,
+        "previous_close": 3533.6,
+        "as_of": "2027-01-01",
+        "instrument": "Gold COMEX (Feb'27)",
+        "change_pct": 1.56,
+        "contract_changed": false
+      },
+      {
+        "group": "Commodities",
+        "name": "Copper",
+        "last": 6.026,
+        "previous_close": 5.4795,
+        "as_of": "2027-01-01",
+        "instrument": "Copper (Mar'27)",
+        "change_pct": 9.97,
+        "confirm_before_use": true,
+        "contract_changed": false
+      },
+      {
+        "group": "Currencies",
+        "name": "Pound/dollar",
+        "last": 1.2675,
+        "previous_close": 1.267,
+        "as_of": "2027-01-01T16:00:00.000-0500",
+        "instrument": "GBP/USD",
+        "change_pct": 0.04
+      },
+      {
+        "group": "Currencies",
+        "name": "Euro/dollar",
+        "last": 1.054,
+        "previous_close": null,
+        "as_of": "2026-12-31T19:03:00.000-0500",
+        "instrument": "EUR/USD",
+        "change_pct": null
+      },
+      {
+        "group": "Currencies",
+        "name": "Dollar/yen",
+        "last": 162.97,
+        "previous_close": 162.44,
+        "as_of": "2026-12-31T16:59:00.000-0500",
+        "instrument": "USD/JPY",
+        "change_pct": 0.33
+      },
+      {
+        "group": "Currencies",
+        "name": "Dollar index",
+        "last": 107.44,
+        "previous_close": null,
+        "as_of": "2026-12-31",
+        "instrument": "ICE U.S. Dollar Index",
+        "change_pct": null
+      }
+    ],
+    "problems": [
+      "UK 10-year: level is fine, but its change isn't available",
+      "Euro/dollar: level is fine, but its change isn't available",
+      "Dollar index: level is fine, but its change isn't available"
+    ]
+  },
+  "starts": [
+    0.0,
+    13.4,
+    38.4,
+    61.2,
+    83.9,
+    109.2,
+    130.7,
+    157.2,
+    181.4,
+    220.9,
+    245.6,
+    259.6,
+    268.3,
+    283.3,
+    298.6,
+    316.6
+  ]
+}
